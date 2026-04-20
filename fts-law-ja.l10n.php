@@ -1,0 +1,2 @@
+<?php
+return ['project-id-version'=>'FTS Law – Foreign Legal &amp; Visa Support','report-msgid-bugs-to'=>'','pot-creation-date'=>'2026-04-10 11:36+0000','po-revision-date'=>'2026-04-16 06:54+0000','last-translator'=>'admin','language-team'=>'Japanese','language'=>'ja','plural-forms'=>'nplurals=1; plural=0;','mime-version'=>'1.0','content-type'=>'text/plain; charset=UTF-8','content-transfer-encoding'=>'8bit','x-generator'=>'Loco https://localise.biz/','x-loco-version'=>'2.8.3; wp-6.9.4; php-8.4.19','x-domain'=>'fts-law','messages'=>[]];
