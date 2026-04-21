@@ -21,7 +21,7 @@ msgstr ""
 "X-Loco-Version: 2.8.3; wp-6.9.4; php-8.4.20"
 
 #: archive.php:19
-msgid "Legal Blog & Insights"
+msgid "Legal Blog &amp; Insights"
 msgstr "法律博客与见解"
 
 #: archive.php:20
@@ -76,20 +76,20 @@ msgid "Legal Insight"
 msgstr "法律见解"
 
 #: archive.php:136
-msgid "Read Article →"
-msgstr "阅读文章 →"
+msgid "Read Article &rarr;"
+msgstr "阅读文章 &rarr;"
 
 #: archive.php:152
 msgid "Blog pages"
 msgstr "博客页面"
 
 #: archive.php:156
-msgid "← Newer Articles"
-msgstr "← 较新的文章"
+msgid "&larr; Newer Articles"
+msgstr "&larr; 较新的文章"
 
 #: archive.php:157
-msgid "Older Articles →"
-msgstr "较旧的文章 →"
+msgid "Older Articles &rarr;"
+msgstr "较旧的文章 &rarr;"
 
 #: archive.php:158
 msgid "Page "
@@ -123,7 +123,7 @@ msgstr "按法律主题浏览"
 #: page-contact.php:469 page-investor-visa.php:18 page-kitap.php:19
 #: page-kitas.php:19 page-services.php:329 page-visa-extension.php:18
 #: single.php:286
-msgid "Visa & Immigration"
+msgid "Visa &amp; Immigration"
 msgstr "签证与移民"
 
 #: archive.php:204 front-page.php:205 front-page.php:303 front-page.php:507
@@ -165,9 +165,9 @@ msgstr "我们的法律团队可就签证事宜、公司设立、外国投资法
 #: footer.php:30
 msgid ""
 "Professional legal services for foreign investors, entrepreneurs, and "
-"expatriates in Indonesia. Specialising in visa & immigration, PT "
+"expatriates in Indonesia. Specialising in visa &amp; immigration, PT "
 "PMA company setup, foreign investment law, and business legal support."
-msgstr "为在印尼的外国投资者、企业家和外籍人士提供专业的法律服务。专注于签证与移民、PT PMA（外资公司）设立、外国投资法以及商业法律支持。"
+msgstr "为在印尼的外国投资者、企业家和外籍人士提供专业的法律服务。专注于签证与移民、PT&nbsp;PMA（外资公司）设立、外国投资法以及商业法律支持。"
 
 #: footer.php:33 front-page.php:52 front-page.php:67 front-page.php:107
 #: page-contact.php:373 page-lawyer.php:46
@@ -208,7 +208,7 @@ msgid "Contact"
 msgstr "联系我们"
 
 #: front-page.php:23
-msgid "Foreign Legal & Visa Support"
+msgid "Foreign Legal &amp; Visa Support"
 msgstr "涉外法律与签证支持"
 
 #: front-page.php:24
@@ -257,11 +257,11 @@ msgid "Foreign Investor Legal Support"
 msgstr "外国投资者法律支持"
 
 #: front-page.php:75
-msgid "Visa & Immigration Services"
+msgid "Visa &amp; Immigration Services"
 msgstr "签证与移民服务"
 
 #: front-page.php:79
-msgid "Corporate Law & Business Setup"
+msgid "Corporate Law &amp; Business Setup"
 msgstr "公司法与商业设立"
 
 #: front-page.php:101 page-lawyer.php:20
@@ -277,10 +277,10 @@ msgstr "为外国投资者、企业主和外籍人士在印尼法律事务中提
 #: front-page.php:109
 msgid ""
 "Experienced in immigration law, corporate law, and foreign investment "
-"matters. Providing lawyer-supervised legal services for KITAS & KITAP "
+"matters. Providing lawyer-supervised legal services for KITAS &amp; KITAP "
 "visas, PT PMA company setup, shareholder agreements, and business legal "
 "advisory."
-msgstr "在移民法、公司法和外国投资事务方面拥有丰富经验。提供由律师监督的 KITAS（临时居留）和 KITAP（永久居留）签证、PT PMA（外资公司）设立、股东协议及商业法律咨询等服务。"
+msgstr "在移民法、公司法和外国投资事务方面拥有丰富经验。提供由律师监督的 KITAS（临时居留）和 KITAP（永久居留）签证、PT&nbsp;PMA（外资公司）设立、股东协议及商业法律咨询等服务。"
 
 #: front-page.php:113 page-contact.php:381 page-contact.php:385
 #: page-lawyer.php:247
@@ -411,15 +411,15 @@ msgid "Business Setup"
 msgstr "商业设立"
 
 #: front-page.php:207 page-company-setup.php:440
-msgid "PT PMA Registration"
-msgstr "PT PMA 注册"
+msgid "PT&nbsp;PMA Registration"
+msgstr "PT&nbsp;PMA 注册"
 
 #: front-page.php:208 page-consultation.php:174 page-contact.php:138
 msgid "Business Licensing"
 msgstr "营业执照"
 
 #: front-page.php:209
-msgid "OSS & NIB Registration"
+msgid "OSS &amp; NIB Registration"
 msgstr "OSS 与 NIB 注册"
 
 #: front-page.php:210 page-company-setup.php:118 page-pt-pma.php:69
@@ -474,11 +474,11 @@ msgid "Market Entry Support"
 msgstr "市场进入支持"
 
 #: front-page.php:249
-msgid "View All Services →"
-msgstr "查看所有服务 →"
+msgid "View All Services &rarr;"
+msgstr "查看所有服务 &rarr;"
 
 #: front-page.php:261
-msgid "Visa & Immigration Support"
+msgid "Visa &amp; Immigration Support"
 msgstr "签证与移民支持"
 
 #: front-page.php:263
@@ -516,8 +516,8 @@ msgid "Investor Visa"
 msgstr "投资者签证"
 
 #: front-page.php:282
-msgid "KITAS for foreign business owners with a PT PMA company in Indonesia."
-msgstr "适用于在印尼拥有 PT PMA 公司的外国企业主的 KITAS。"
+msgid "KITAS for foreign business owners with a PT&nbsp;PMA company in Indonesia."
+msgstr "适用于在印尼拥有 PT&nbsp;PMA 公司的外国企业主的 KITAS。"
 
 #: front-page.php:288
 msgid "Legal support for extending your stay permit before it expires."
@@ -533,11 +533,11 @@ msgid ""
 "through a PT PMA (Penanaman Modal Asing) company. We guide you through "
 "the entire setup process — from structure planning to government "
 "registration."
-msgstr "外国投资者可以通过 PT PMA（外商投资公司）在印尼合法拥有和经营企业。我们为您指导整个设立过程——从结构规划到政府注册。"
+msgstr "外国投资者可以通过 PT&nbsp;PMA（外商投资公司）在印尼合法拥有和经营企业。我们为您指导整个设立过程——从结构规划到政府注册。"
 
 #: front-page.php:309
-msgid "PT PMA company formation"
-msgstr "PT PMA 公司成立"
+msgid "PT&nbsp;PMA company formation"
+msgstr "PT&nbsp;PMA 公司成立"
 
 #: front-page.php:310
 msgid "Foreign ownership structure advice"
@@ -548,7 +548,7 @@ msgid "OSS / NIB business licensing"
 msgstr "OSS / NIB 商业许可"
 
 #: front-page.php:312
-msgid "Director & Commissioner setup"
+msgid "Director &amp; Commissioner setup"
 msgstr "董事与监事设立"
 
 #: front-page.php:313
@@ -556,8 +556,8 @@ msgid "Shareholder agreement drafting"
 msgstr "股东协议起草"
 
 #: front-page.php:317 page-services.php:183
-msgid "PT PMA Setup Details"
-msgstr "PT PMA 设立详情"
+msgid "PT&nbsp;PMA Setup Details"
+msgstr "PT&nbsp;PMA 设立详情"
 
 #: front-page.php:320 page-services.php:209
 msgid "Company Setup Overview"
@@ -565,8 +565,8 @@ msgstr "公司设立概览"
 
 #: front-page.php:327 page-company-setup.php:119 page-services.php:174
 #: single.php:291
-msgid "PT PMA"
-msgstr "PT PMA (外资公司)"
+msgid "PT&nbsp;PMA"
+msgstr "PT&nbsp;PMA (外资公司)"
 
 #: front-page.php:328
 msgid "Foreign Investment Company"
@@ -618,21 +618,21 @@ msgstr "外国人在印尼可以拥有公司吗？"
 msgid ""
 "Understand foreign ownership rules, PT PMA basics, and legal structure "
 "options available to international investors."
-msgstr "了解外资所有权规则、PT PMA 基础知识以及国际投资者可用的法律结构选项。"
+msgstr "了解外资所有权规则、PT&nbsp;PMA 基础知识以及国际投资者可用的法律结构选项。"
 
 #: front-page.php:364 front-page.php:372 front-page.php:380
-msgid "Read Guide →"
-msgstr "阅读指南 →"
+msgid "Read Guide &rarr;"
+msgstr "阅读指南 &rarr;"
 
 #: front-page.php:369
-msgid "PT PMA Company Structure Explained"
-msgstr "PT PMA 公司结构解析"
+msgid "PT&nbsp;PMA Company Structure Explained"
+msgstr "PT&nbsp;PMA 公司结构解析"
 
 #: front-page.php:370
 msgid ""
 "Learn about shareholders, directors, commissioners, minimum capital "
 "requirements, and licensing steps for a PT PMA in Indonesia."
-msgstr "了解印尼 PT PMA 的股东、董事、监事、最低资本要求以及许可步骤。"
+msgstr "了解印尼 PT&nbsp;PMA 的股东、董事、监事、最低资本要求以及许可步骤。"
 
 #: front-page.php:377
 msgid "How Foreigners Lose Their Company in Indonesia"
@@ -662,8 +662,8 @@ msgstr "外资所有权规则"
 
 #: front-page.php:402 page-consultation.php:525 page-guide.php:51
 #: page-services.php:399
-msgid "PT PMA Structure"
-msgstr "PT PMA 结构"
+msgid "PT&nbsp;PMA Structure"
+msgstr "PT&nbsp;PMA 结构"
 
 #: front-page.php:403 page-guide.php:52 page-services.php:401
 msgid "Nominee Shareholder Risks"
@@ -674,7 +674,7 @@ msgid "Director Removal Risks"
 msgstr "董事罢免风险"
 
 #: front-page.php:405
-msgid "Visa & Immigration Basics"
+msgid "Visa &amp; Immigration Basics"
 msgstr "签证与移民基础知识"
 
 #: front-page.php:410
@@ -777,8 +777,8 @@ msgid ""
 msgstr "申请投资者 KITAS 的分步指南，包括资格、所需文件和办理时间。"
 
 #: front-page.php:501 front-page.php:512 front-page.php:523
-msgid "Read more →"
-msgstr "阅读更多 →"
+msgid "Read more &rarr;"
+msgstr "阅读更多 &rarr;"
 
 #: front-page.php:508
 msgid "How to Start a Company in Indonesia as a Foreigner"
@@ -788,7 +788,7 @@ msgstr "外国人如何在印尼创立公司"
 msgid ""
 "Everything foreign investors need to know about setting up a PT PMA — "
 "from minimum capital to business licensing."
-msgstr "外国投资者需要了解的有关设立 PT PMA 的所有信息——从最低资本到营业执照。"
+msgstr "外国投资者需要了解的有关设立 PT&nbsp;PMA 的所有信息——从最低资本到营业执照。"
 
 #: front-page.php:518
 msgid "Business Law"
@@ -805,8 +805,8 @@ msgid ""
 msgstr "了解投资负面清单、BKPM（投资协调委员会）法规以及哪些领域允许 100% 外资全资控股。"
 
 #: front-page.php:532 single.php:349
-msgid "View All Articles →"
-msgstr "查看所有文章 →"
+msgid "View All Articles &rarr;"
+msgstr "查看所有文章 &rarr;"
 
 #: front-page.php:546 page-contact.php:19
 msgid "Contact Our Office"
@@ -843,8 +843,8 @@ msgid "Legal Matter"
 msgstr "法律事务"
 
 #: front-page.php:576
-msgid "Company Setup (PT PMA)"
-msgstr "公司设立 (PT PMA)"
+msgid "Company Setup (PT&nbsp;PMA)"
+msgstr "公司设立 (PT&nbsp;PMA)"
 
 #: front-page.php:579 page-company-setup.php:508 page-consultation.php:442
 #: page-contract-drafting.php:398 page-foreign-investment.php:454
@@ -920,7 +920,7 @@ msgid "Legal Services"
 msgstr "法律服务"
 
 #: functions.php:202
-msgid "Visa & Immigration"
+msgid "Visa &amp; Immigration"
 msgstr "签证与移民"
 
 #: functions.php:204
@@ -946,8 +946,8 @@ msgstr "概览"
 #: page-foreign-investment.php:442 page-guide.php:352
 #: page-investor-visa.php:409 page-lawyer.php:110 page-services.php:353
 #: page-visa.php:351
-msgid "PT PMA Setup"
-msgstr "PT PMA 设立"
+msgid "PT&nbsp;PMA Setup"
+msgstr "PT&nbsp;PMA 设立"
 
 #: functions.php:220 page-consultation.php:454 page-contact.php:519
 #: page-privacy-policy.php:558 page-pt-pma.php:643 page-visa.php:363
@@ -963,8 +963,8 @@ msgid "Search Results"
 msgstr "搜索结果"
 
 #: header.php:33
-msgid "LAW OFFICE • SYARIF & PARTNERS"
-msgstr "律师事务所 • SYARIF & PARTNERS"
+msgid "LAW OFFICE &bull; SYARIF &amp; PARTNERS"
+msgstr "律师事务所 &bull; SYARIF &amp; 合作伙伴"
 
 #: header.php:41
 msgid "Open navigation menu"
@@ -985,12 +985,12 @@ msgid ""
 msgstr "随时了解印尼外国投资者的最新法律动态。"
 
 #: index.php:41
-msgid "← Newer"
-msgstr "← 较新"
+msgid "&larr; Newer"
+msgstr "&larr; 较新"
 
 #: index.php:42
-msgid "Older →"
-msgstr "较旧 →"
+msgid "Older &rarr;"
+msgstr "较旧 &rarr;"
 
 #: index.php:50
 msgid "No articles found"
@@ -1023,11 +1023,11 @@ msgstr "超越公司设立的法律支持"
 
 #: page-business-legal.php:39
 msgid ""
-"Setting up a PT PMA is only the beginning. Foreign-owned businesses in "
+"Setting up a PT&nbsp;PMA is only the beginning. Foreign-owned businesses in "
 "Indonesia face ongoing legal obligations — from BKPM reporting and corporate "
 "governance to contract management, employment law compliance, and dispute "
 "prevention."
-msgstr "设立 PT PMA 只是一个开始。在印尼的外资企业面临持续的法律义务——从 BKPM（投资协调委员会）报告和公司治理，到合同管理、劳动法合规以及纠纷预防。"
+msgstr "设立 PT&nbsp;PMA 只是一个开始。在印尼的外资企业面临持续的法律义务——从 BKPM（投资协调委员会）报告和公司治理，到合同管理、劳动法合规以及纠纷预防。"
 
 #: page-business-legal.php:42
 msgid ""
@@ -1062,7 +1062,7 @@ msgid "Advisory"
 msgstr "咨询"
 
 #: page-business-legal.php:58
-msgid "Corporate governance & business legal advice"
+msgid "Corporate governance &amp; business legal advice"
 msgstr "公司治理及商业法律建议"
 
 #: page-business-legal.php:61 page-business-legal.php:135
@@ -1096,7 +1096,7 @@ msgid "Employment"
 msgstr "雇佣"
 
 #: page-business-legal.php:74
-msgid "Employment agreements & HR legal compliance"
+msgid "Employment agreements &amp; HR legal compliance"
 msgstr "雇佣协议及人力资源法律合规"
 
 #: page-business-legal.php:77
@@ -1104,7 +1104,7 @@ msgid "Disputes"
 msgstr "纠纷"
 
 #: page-business-legal.php:78
-msgid "Early dispute identification & prevention"
+msgid "Early dispute identification &amp; prevention"
 msgstr "早期纠纷识别与预防"
 
 #: page-business-legal.php:83
@@ -1150,21 +1150,21 @@ msgstr "英语印尼法律指导"
 
 #: page-business-legal.php:123
 msgid ""
-"Legal support for maintaining proper corporate governance in your PT PMA — "
+"Legal support for maintaining proper corporate governance in your PT&nbsp;PMA — "
 "including shareholder meetings, board resolutions, director appointments, "
 "share transfers, and corporate secretary functions."
-msgstr "为您的 PT PMA 维持良好公司治理提供法律支持——包括股东大会、董事会决议、董事任命、股份转让和公司秘书职能。"
+msgstr "为您的 PT&nbsp;PMA 维持良好公司治理提供法律支持——包括股东大会、董事会决议、董事任命、股份转让和公司秘书职能。"
 
 #: page-business-legal.php:126
 msgid "Annual General Meeting (RUPS) preparation"
 msgstr "年度股东大会 (RUPS) 准备"
 
 #: page-business-legal.php:127
-msgid "Board resolutions & minutes"
+msgid "Board resolutions &amp; minutes"
 msgstr "董事会决议及会议记录"
 
 #: page-business-legal.php:128
-msgid "Director appointment & removal"
+msgid "Director appointment &amp; removal"
 msgstr "董事任命与罢免"
 
 #: page-business-legal.php:129
@@ -1177,13 +1177,13 @@ msgstr "业务合规监控"
 
 #: page-business-legal.php:138
 msgid ""
-"Ongoing monitoring and management of your PT PMA's regulatory compliance "
+"Ongoing monitoring and management of your PT&nbsp;PMA's regulatory compliance "
 "obligations — BKPM/OSS reporting, licence renewals, tax filings, and "
 "employment law compliance."
-msgstr "持续监控和管理您 PT PMA 的监管合规义务——BKPM/OSS 报告、执照续期、税务申报以及劳动法合规。"
+msgstr "持续监控和管理您 PT&nbsp;PMA 的监管合规义务——BKPM/OSS 报告、执照续期、税务申报以及劳动法合规。"
 
 #: page-business-legal.php:141
-msgid "Quarterly & annual LKPM reporting"
+msgid "Quarterly &amp; annual LKPM reporting"
 msgstr "季度和年度 LKPM 报告"
 
 #: page-business-legal.php:142
@@ -1203,7 +1203,7 @@ msgid "Protection"
 msgstr "保护"
 
 #: page-business-legal.php:151
-msgid "Dispute Prevention & Management"
+msgid "Dispute Prevention &amp; Management"
 msgstr "纠纷预防与管理"
 
 #: page-business-legal.php:153
@@ -1230,7 +1230,7 @@ msgid "Pre-litigation legal strategy"
 msgstr "诉前法律策略"
 
 #: page-business-legal.php:166
-msgid "Contract & Agreement Review"
+msgid "Contract &amp; Agreement Review"
 msgstr "合同与协议审查"
 
 #: page-business-legal.php:168
@@ -1253,7 +1253,7 @@ msgid "Service contract negotiation support"
 msgstr "服务合同谈判支持"
 
 #: page-business-legal.php:174
-msgid "MoU & letter of intent review"
+msgid "MoU &amp; letter of intent review"
 msgstr "谅解备忘录 (MoU) 及意向书审查"
 
 #: page-business-legal.php:181
@@ -1284,15 +1284,15 @@ msgid "Foreign worker permit (IMTA/RPTKA) support"
 msgstr "外籍劳工许可证 (IMTA/RPTKA) 支持"
 
 #: page-business-legal.php:203
-msgid "Corporate Governance for PT PMA"
-msgstr "PT PMA 公司治理"
+msgid "Corporate Governance for PT&nbsp;PMA"
+msgstr "PT&nbsp;PMA 公司治理"
 
 #: page-business-legal.php:205
 msgid ""
-"Proper corporate governance is a legal requirement for PT PMA companies "
+"Proper corporate governance is a legal requirement for PT&nbsp;PMA companies "
 "under Indonesian Company Law. We manage the governance obligations on your "
 "behalf."
-msgstr "在印尼公司法下，良好的公司治理是 PT PMA 公司的法律要求。我们代您管理这些治理义务。"
+msgstr "在印尼公司法下，良好的公司治理是 PT&nbsp;PMA 公司的法律要求。我们代您管理这些治理义务。"
 
 #: page-business-legal.php:212
 msgid "Annual GMS (RUPS)"
@@ -1344,10 +1344,10 @@ msgstr "增资"
 
 #: page-business-legal.php:246
 msgid ""
-"Legal process for increasing the authorised or paid-up capital of your PT "
+"Legal process for increasing the authorised or paid-up capital of your PT&nbsp;"
 "PMA — including shareholder resolution, notarial deed amendment, and BKPM "
 "notification."
-msgstr "增加 PT PMA 授权资本或实缴资本的法律程序——包括股东决议、公证书修正及 BKPM 通知。"
+msgstr "增加 PT&nbsp;PMA 授权资本或实缴资本的法律程序——包括股东决议、公证书修正及 BKPM 通知。"
 
 #: page-business-legal.php:252
 msgid "Articles of Association Updates"
@@ -1361,7 +1361,7 @@ msgid ""
 msgstr "修改公司章程以反映商业活动、公司名称、注册地址或所有权结构的变更——通过公证书及司法人权部审批完成。"
 
 #: page-business-legal.php:260
-msgid "Banking & Signatory Authority"
+msgid "Banking &amp; Signatory Authority"
 msgstr "银行与签字权限"
 
 #: page-business-legal.php:262
@@ -1383,14 +1383,14 @@ msgid ""
 msgstr "维护公司的法律文件档案——契约历史、股东大会纪要、决议、股东名册及执照文件——符合印尼公司法的要求。"
 
 #: page-business-legal.php:284
-msgid "PT PMA Annual Compliance Calendar"
-msgstr "PT PMA 年度合规日历"
+msgid "PT&nbsp;PMA Annual Compliance Calendar"
+msgstr "PT&nbsp;PMA 年度合规日历"
 
 #: page-business-legal.php:286
 msgid ""
-"Key compliance deadlines for PT PMA companies throughout the year. Our team "
+"Key compliance deadlines for PT&nbsp;PMA companies throughout the year. Our team "
 "monitors and manages all of these for our business legal support clients."
-msgstr "PT PMA 公司全年的关键合规截止日期。我们的团队为商业法律支持客户监控并管理所有这些事项。"
+msgstr "PT&nbsp;PMA 公司全年的关键合规截止日期。我们的团队为商业法律支持客户监控并管理所有这些事项。"
 
 #: page-business-legal.php:292
 msgid "Q1 (Jan – Mar)"
@@ -1453,7 +1453,7 @@ msgid "Year-end GMS preparation"
 msgstr "年终股东大会准备"
 
 #: page-business-legal.php:323
-msgid "Year-end compliance & governance review"
+msgid "Year-end compliance &amp; governance review"
 msgstr "年终合规与治理审查"
 
 #: page-business-legal.php:330
@@ -1461,9 +1461,9 @@ msgid ""
 "<strong>📌 Never Miss a Deadline:</strong> Our business legal support clients "
 "receive automated reminders and proactive management of all compliance "
 "deadlines. Missing LKPM reports or corporate filings can result in "
-"administrative penalties and may affect your PT PMA's investment "
+"administrative penalties and may affect your PT&nbsp;PMA's investment "
 "registration status."
-msgstr "<strong>📌 绝不错过截止日期：</strong> 我们的商业法律支持客户会收到自动提醒及所有合规截止日期的主动管理。错过 LKPM 报告或公司申报可能导致行政处罚，并可能影响您 PT PMA 的投资注册状态。"
+msgstr "<strong>📌 绝不错过截止日期：</strong> 我们的商业法律支持客户会收到自动提醒及所有合规截止日期的主动管理。错过 LKPM 报告或公司申报可能导致行政处罚，并可能影响您 PT&nbsp;PMA 的投资注册状态。"
 
 #: page-business-legal.php:341
 msgid "Who Needs Business Legal Support?"
@@ -1476,9 +1476,9 @@ msgstr "我们持续的商业法律支持对以下类型的客户最有价值。
 
 #: page-business-legal.php:350
 msgid ""
-"<strong>PT PMA Owners</strong> who want ongoing legal protection and "
+"<strong>PT&nbsp;PMA Owners</strong> who want ongoing legal protection and "
 "compliance management without hiring in-house legal staff."
-msgstr "希望获得持续法律保护及合规管理而无需雇佣内部法律员工的 <strong>PT PMA 所有者</strong>。"
+msgstr "希望获得持续法律保护及合规管理而无需雇佣内部法律员工的 <strong>PT&nbsp;PMA 所有者</strong>。"
 
 #: page-business-legal.php:355
 msgid ""
@@ -1507,7 +1507,7 @@ msgstr "相关法律服务"
 
 #: page-business-legal.php:382 page-contract-drafting.php:17
 #: page-lawyer.php:220 page-legal-risk.php:492 page-services.php:249
-msgid "Contract Drafting & Review"
+msgid "Contract Drafting &amp; Review"
 msgstr "合同起草与审查"
 
 #: page-business-legal.php:383
@@ -1578,11 +1578,11 @@ msgstr "在印尼，外资企业所有权的主要载体是"
 
 #: page-company-setup.php:51
 msgid ""
-"<strong>PT PMA</strong> (Perseroan Terbatas Penanaman Modal Asing) — a "
-"Foreign Investment Limited Liability Company. A PT PMA allows foreign "
+"<strong>PT&nbsp;PMA</strong> (Perseroan Terbatas Penanaman Modal Asing) — a "
+"Foreign Investment Limited Liability Company. A PT&nbsp;PMA allows foreign "
 "nationals to hold shares in an Indonesian company, subject to sector-"
 "specific ownership limits set by the government's Positive Investment List."
-msgstr "<strong>PT PMA</strong>（Perseroan Terbatas Penanaman Modal Asing）——外商投资有限责任公司。PT PMA 允许外国人持有印尼公司的股份，但需遵守政府正面投资清单中针对特定领域的所有权限制。"
+msgstr "<strong>PT&nbsp;PMA</strong>（Perseroan Terbatas Penanaman Modal Asing）——外商投资有限责任公司。PT&nbsp;PMA 允许外国人持有印尼公司的股份，但需遵守政府正面投资清单中针对特定领域的所有权限制。"
 
 #: page-company-setup.php:54
 msgid ""
@@ -1611,8 +1611,8 @@ msgid "Main Vehicle"
 msgstr "主要载体"
 
 #: page-company-setup.php:68
-msgid "PT PMA (Foreign Investment Company)"
-msgstr "PT PMA（外商投资公司）"
+msgid "PT&nbsp;PMA (Foreign Investment Company)"
+msgstr "PT&nbsp;PMA（外商投资公司）"
 
 #: page-company-setup.php:71
 msgid "Min. Investment"
@@ -1655,8 +1655,8 @@ msgid "4–8 weeks (full setup)"
 msgstr "4–8 周（完整设立）"
 
 #: page-company-setup.php:93
-msgid "PT PMA Full Details →"
-msgstr "PT PMA 完整详情 →"
+msgid "PT&nbsp;PMA Full Details &rarr;"
+msgstr "PT&nbsp;PMA 完整详情 &rarr;"
 
 #: page-company-setup.php:109
 msgid "Business Structure Options for Foreign Investors"
@@ -1705,8 +1705,8 @@ msgid "Subject to BKPM / OSS registration"
 msgstr "须经 BKPM / OSS 注册"
 
 #: page-company-setup.php:134 page-foreign-investment.php:424
-msgid "PT PMA Setup Details →"
-msgstr "PT PMA 设立详情 →"
+msgid "PT&nbsp;PMA Setup Details &rarr;"
+msgstr "PT&nbsp;PMA 设立详情 &rarr;"
 
 #: page-company-setup.php:139
 msgid "Domestic Entity"
@@ -1732,8 +1732,8 @@ msgid "100% Indonesian ownership required"
 msgstr "要求 100% 印尼所有权"
 
 #: page-company-setup.php:147
-msgid "Simpler registration requirements than PT PMA"
-msgstr "注册要求比 PT PMA 简单"
+msgid "Simpler registration requirements than PT&nbsp;PMA"
+msgstr "注册要求比 PT&nbsp;PMA 简单"
 
 #: page-company-setup.php:148
 msgid "Lower minimum capital requirements"
@@ -1785,8 +1785,8 @@ msgid "Marketing and research only"
 msgstr "仅限营销和研究"
 
 #: page-company-setup.php:170
-msgid "Lower setup requirements than PT PMA"
-msgstr "设立要求低于 PT PMA"
+msgid "Lower setup requirements than PT&nbsp;PMA"
+msgstr "设立要求低于 PT&nbsp;PMA"
 
 #: page-company-setup.php:171
 msgid "Suitable for market entry research phase"
@@ -1797,21 +1797,21 @@ msgid "Cannot sponsor Investor KITAS"
 msgstr "不能担保投资者 KITAS"
 
 #: page-company-setup.php:177
-msgid "Ask About KPPA →"
-msgstr "咨询 KPPA →"
+msgid "Ask About KPPA &rarr;"
+msgstr "咨询 KPPA &rarr;"
 
 #: page-company-setup.php:187
 msgid ""
 "<strong>Our Recommendation:</strong> For most foreign investors who want to "
 "actively operate, manage, or earn revenue from a business in Indonesia, a "
-"<strong>PT PMA is the correct legal structure</strong>. It provides the "
+"<strong>PT&nbsp;PMA is the correct legal structure</strong>. It provides the "
 "strongest legal protection, full commercial rights, and eligibility for an "
 "Investor KITAS."
-msgstr "<strong>我们的建议：</strong> 对于大多数希望在印尼积极运营、管理或从业务中获得收入的外国投资者来说，<strong>PT PMA 是正确的法律结构</strong>。它提供了最强的法律保护、充分的商业权利以及申请投资者 KITAS 的资格。"
+msgstr "<strong>我们的建议：</strong> 对于大多数希望在印尼积极运营、管理或从业务中获得收入的外国投资者来说，<strong>PT&nbsp;PMA 是正确的法律结构</strong>。它提供了最强的法律保护、充分的商业权利以及申请投资者 KITAS 的资格。"
 
 #: page-company-setup.php:193 page-investor-visa.php:121
-msgid "PT PMA Setup Guide →"
-msgstr "PT PMA 设立指南 →"
+msgid "PT&nbsp;PMA Setup Guide &rarr;"
+msgstr "PT&nbsp;PMA 设立指南 &rarr;"
 
 #: page-company-setup.php:207
 msgid "Foreign Ownership Rules in Indonesia"
@@ -1830,14 +1830,14 @@ msgstr "100% 开放领域"
 
 #: page-company-setup.php:218
 msgid ""
-"Some business sectors allow 100% foreign ownership through a PT PMA. "
+"Some business sectors allow 100% foreign ownership through a PT&nbsp;PMA. "
 "Examples include certain technology, tourism, industrial, and service "
 "sectors."
-msgstr "部分商业领域允许通过 PT PMA 实行 100% 外资所有。例子包括特定技术、旅游、工业和服务领域。"
+msgstr "部分商业领域允许通过 PT&nbsp;PMA 实行 100% 外资所有。例子包括特定技术、旅游、工业和服务领域。"
 
 #: page-company-setup.php:223
-msgid "View Investment Rules →"
-msgstr "查看投资规则 →"
+msgid "View Investment Rules &rarr;"
+msgstr "查看投资规则 &rarr;"
 
 #: page-company-setup.php:229
 msgid "Partially Open Sectors"
@@ -1850,8 +1850,8 @@ msgid ""
 msgstr "部分领域允许外资所有权达到指定比例（如 49%、67% 或 95%），要求印尼方共同持有剩余部分。"
 
 #: page-company-setup.php:236
-msgid "Check Your Sector →"
-msgstr "检查您的领域 →"
+msgid "Check Your Sector &rarr;"
+msgstr "检查您的领域 &rarr;"
 
 #: page-company-setup.php:242
 msgid "Restricted / Closed Sectors"
@@ -1865,8 +1865,8 @@ msgid ""
 msgstr "某些领域完全禁止外资进入，或仅保留给印尼国民。例子包括特定媒体、国防和文化领域。"
 
 #: page-company-setup.php:249
-msgid "View Restrictions →"
-msgstr "查看限制 →"
+msgid "View Restrictions &rarr;"
+msgstr "查看限制 &rarr;"
 
 #: page-company-setup.php:255
 msgid "Get Legal Advice First"
@@ -1880,8 +1880,8 @@ msgid ""
 msgstr "在确认商业结构之前，我们的律师会根据当前的正面投资清单审查您预期的活动，以确认您的所有权选项。"
 
 #: page-company-setup.php:262
-msgid "Book Consultation →"
-msgstr "预约咨询 →"
+msgid "Book Consultation &rarr;"
+msgstr "预约咨询 &rarr;"
 
 #: page-company-setup.php:278
 msgid "General Company Setup Process in Indonesia"
@@ -1889,10 +1889,10 @@ msgstr "印尼一般公司设立流程"
 
 #: page-company-setup.php:280
 msgid ""
-"A simplified overview of the steps involved in setting up a PT PMA in "
-"Indonesia. Full details and a step-by-step guide are on our PT PMA Setup "
+"A simplified overview of the steps involved in setting up a PT&nbsp;PMA in "
+"Indonesia. Full details and a step-by-step guide are on our PT&nbsp;PMA Setup "
 "page."
-msgstr "在印尼设立 PT PMA 的简化步骤概览。完整详情和分步指南在我们的 PT PMA 设立页面。"
+msgstr "在印尼设立 PT&nbsp;PMA 的简化步骤概览。完整详情和分步指南在我们的 PT&nbsp;PMA 设立页面。"
 
 #: page-company-setup.php:287 page-investor-visa.php:238 page-kitap.php:262
 #: page-kitas.php:240
@@ -1948,7 +1948,7 @@ msgid ""
 msgstr "通过在线单次提交 (OSS) 系统注册公司以获得 NIB（商业登记证）和营业执照。"
 
 #: page-company-setup.php:327
-msgid "NPWP & Tax Registration"
+msgid "NPWP &amp; Tax Registration"
 msgstr "NPWP 与税务注册"
 
 #: page-company-setup.php:329
@@ -1958,7 +1958,7 @@ msgid ""
 msgstr "在税务总局注册公司税号 (NPWP)。这是开始任何商业活动之前必须的。"
 
 #: page-company-setup.php:335
-msgid "Business Licence & Sector Permit"
+msgid "Business Licence &amp; Sector Permit"
 msgstr "营业执照与行业许可"
 
 #: page-company-setup.php:337
@@ -1979,8 +1979,8 @@ msgid ""
 msgstr "开设印尼企业银行账户并完成最低实缴资本注入要求。我们协助提供银行介绍和注资文件。"
 
 #: page-company-setup.php:355
-msgid "See Full PT PMA Setup Guide →"
-msgstr "查看完整 PT PMA 设立指南 →"
+msgid "See Full PT&nbsp;PMA Setup Guide &rarr;"
+msgstr "查看完整 PT&nbsp;PMA 设立指南 &rarr;"
 
 #: page-company-setup.php:369
 msgid "Why Legal Support Is Essential for Company Setup"
@@ -1988,9 +1988,9 @@ msgstr "为什么法律支持对公司设立至关重要"
 
 #: page-company-setup.php:371
 msgid ""
-"Setting up a PT PMA without legal guidance exposes foreign investors to "
+"Setting up a PT&nbsp;PMA without legal guidance exposes foreign investors to "
 "significant legal and financial risks."
-msgstr "在没有法律指导的情况下设立 PT PMA 会使外国投资者面临重大的法律和财务风险。"
+msgstr "在没有法律指导的情况下设立 PT&nbsp;PMA 会使外国投资者面临重大的法律和财务风险。"
 
 #: page-company-setup.php:378
 msgid "Correct Legal Structure"
@@ -2020,10 +2020,10 @@ msgstr "政府合规"
 
 #: page-company-setup.php:396
 msgid ""
-"PT PMA companies face specific reporting obligations to BKPM, OSS, and tax "
+"PT&nbsp;PMA companies face specific reporting obligations to BKPM, OSS, and tax "
 "authorities. Non-compliance results in penalties and may jeopardise your "
 "business licence."
-msgstr "PT PMA 公司面临对 BKPM、OSS 和税务机关的具体报告义务。不合规会导致处罚并可能危及您的营业执照。"
+msgstr "PT&nbsp;PMA 公司面临对 BKPM、OSS 和税务机关的具体报告义务。不合规会导致处罚并可能危及您的营业执照。"
 
 #: page-company-setup.php:402
 msgid "Investor Protection"
@@ -2041,20 +2041,20 @@ msgid "Detailed Guide"
 msgstr "详细指南"
 
 #: page-company-setup.php:422
-msgid "PT PMA Setup – Step-by-Step"
-msgstr "PT PMA 设立 – 分步进行"
+msgid "PT&nbsp;PMA Setup – Step-by-Step"
+msgstr "PT&nbsp;PMA 设立 – 分步进行"
 
 #: page-company-setup.php:424
 msgid ""
-"Our PT PMA Setup page provides a complete guide to setting up a foreign-"
+"Our PT&nbsp;PMA Setup page provides a complete guide to setting up a foreign-"
 "owned company in Indonesia — including investment requirements, government "
 "registration steps, licensing, capital injection, and the Investor KITAS "
 "application process."
-msgstr "我们的 PT PMA 设立页面提供了在印尼设立外资公司的完整指南——包括投资要求、政府注册步骤、执照办理、注资以及投资者 KITAS 申请流程。"
+msgstr "我们的 PT&nbsp;PMA 设立页面提供了在印尼设立外资公司的完整指南——包括投资要求、政府注册步骤、执照办理、注资以及投资者 KITAS 申请流程。"
 
 #: page-company-setup.php:430
-msgid "PT PMA Setup Full Guide"
-msgstr "PT PMA 设立完整指南"
+msgid "PT&nbsp;PMA Setup Full Guide"
+msgstr "PT&nbsp;PMA 设立完整指南"
 
 #: page-company-setup.php:441
 msgid "OSS / NIB Licensing"
@@ -2095,19 +2095,19 @@ msgstr "了解外国投资者的法律框架、所有权限制和合规要求。
 
 #: page-company-setup.php:485
 msgid ""
-"Obtain your stay permit as a foreign shareholder in a PT PMA company in "
+"Obtain your stay permit as a foreign shareholder in a PT&nbsp;PMA company in "
 "Indonesia."
-msgstr "作为印尼 PT PMA 公司的外籍股东获取您的居留许可。"
+msgstr "作为印尼 PT&nbsp;PMA 公司的外籍股东获取您的居留许可。"
 
 #: page-company-setup.php:492
-msgid "Contract & Agreement Drafting"
+msgid "Contract &amp; Agreement Drafting"
 msgstr "合同与协议起草"
 
 #: page-company-setup.php:493
 msgid ""
 "Shareholder agreements, director agreements, and business contracts for your "
-"PT PMA."
-msgstr "为您的 PT PMA 提供股东协议、董事协议和商业合同。"
+"PT&nbsp;PMA."
+msgstr "为您的 PT&nbsp;PMA 提供股东协议、董事协议和商业合同。"
 
 #: page-company-setup.php:501
 msgid ""
@@ -2273,12 +2273,12 @@ msgid "Other Immigration Matter"
 msgstr "其他移民事务"
 
 #: page-consultation.php:171 page-contact.php:135
-msgid "Company & Business"
+msgid "Company &amp; Business"
 msgstr "公司与业务"
 
 #: page-consultation.php:172 page-contact.php:136
-msgid "PT PMA Company Setup"
-msgstr "PT PMA 公司设立"
+msgid "PT&nbsp;PMA Company Setup"
+msgstr "PT&nbsp;PMA 公司设立"
 
 #: page-consultation.php:173
 msgid "Company Structure Advice"
@@ -2422,7 +2422,7 @@ msgid ""
 msgstr "我们通过视频通话 (Zoom / Google Meet)、WhatsApp、电话或在我们的雅加达办公室面谈进行咨询——根据您的偏好。"
 
 #: page-consultation.php:367
-msgid "Legal Advice & Proposal"
+msgid "Legal Advice &amp; Proposal"
 msgstr "法律建议与方案"
 
 #: page-consultation.php:369
@@ -2432,7 +2432,7 @@ msgid ""
 msgstr "您将获得有关您事务的实用法律建议，并在适当的情况下，获得解决您情况所需法律服务的明确方案。"
 
 #: page-consultation.php:375
-msgid "Engagement & Action"
+msgid "Engagement &amp; Action"
 msgstr "委托与行动"
 
 #: page-consultation.php:377
@@ -2491,7 +2491,7 @@ msgid "International Clients"
 msgstr "国际客户"
 
 #: page-consultation.php:498
-msgid "Serving clients from Japan, Korea, EU, US, Australia & more"
+msgid "Serving clients from Japan, Korea, EU, US, Australia &amp; more"
 msgstr "服务来自日本、韩国、欧盟、美国、澳大利亚等地的客户"
 
 #: page-consultation.php:514 page-guide.php:18 page-services.php:388
@@ -2506,13 +2506,13 @@ msgstr "还没准备好预约咨询？"
 msgid ""
 "Download our <strong>Free Legal Guide for Foreign Investors in "
 "Indonesia</strong> to understand the basics of foreign ownership, visa "
-"options, PT PMA structure, and common legal risks — before your first "
+"options, PT&nbsp;PMA structure, and common legal risks — before your first "
 "consultation."
-msgstr "下载我们的 <strong>印尼外国投资者免费法律指南</strong>，在您首次咨询前了解外资所有权基础知识、签证选项、PT PMA 结构以及常见的法律风险。"
+msgstr "下载我们的 <strong>印尼外国投资者免费法律指南</strong>，在您首次咨询前了解外资所有权基础知识、签证选项、PT&nbsp;PMA 结构以及常见的法律风险。"
 
 #: page-consultation.php:520 page-services.php:394
-msgid "Get the Free Guide →"
-msgstr "获取免费指南 →"
+msgid "Get the Free Guide &rarr;"
+msgstr "获取免费指南 &rarr;"
 
 #: page-consultation.php:526
 msgid "Nominee Risks"
@@ -2532,7 +2532,7 @@ msgstr "取得联系"
 
 #: page-contact.php:21
 msgid ""
-"Reach out to our legal team for assistance with visa & immigration, "
+"Reach out to our legal team for assistance with visa &amp; immigration, "
 "company setup, foreign investment, or any other legal matter in Indonesia. "
 "We respond within 1 business day."
 msgstr "联系我们的法律团队，获取有关签证与移民、公司设立、外国投资或印尼任何其他法律事务的协助。我们会在 1 个工作日内回复。"
@@ -2544,8 +2544,8 @@ msgid ""
 msgstr "填写表格，我们的团队将在 1 个工作日内回复。所有咨询均予以完全的法律保密处理。"
 
 #: page-contact.php:118
-msgid "Your company or PT PMA name"
-msgstr "您的公司或 PT PMA 名称"
+msgid "Your company or PT&nbsp;PMA name"
+msgstr "您的公司或 PT&nbsp;PMA 名称"
 
 #: page-contact.php:127
 msgid "What can we help you with?"
@@ -2612,9 +2612,9 @@ msgstr "律师事务所位置地图 – "
 #: page-contact.php:329
 msgid ""
 "<strong>Google Maps will appear here.</strong><br> To add the map, go to "
-"<strong>Appearance → Customize → Contact Information</strong> and paste the "
+"<strong>Appearance &rarr; Customize &rarr; Contact Information</strong> and paste the "
 "Google Maps Embed URL for your office."
-msgstr "<strong>Google 地图将显示在此处。</strong><br> 要添加地图，请前往 <strong>外观 → 自定义 → 联系信息</strong> 并粘贴您办公室的 Google 地图嵌入网址。"
+msgstr "<strong>Google 地图将显示在此处。</strong><br> 要添加地图，请前往 <strong>外观 &rarr; 自定义 &rarr; 联系信息</strong> 并粘贴您办公室的 Google 地图嵌入网址。"
 
 #: page-contact.php:337
 msgid "Open Google Maps"
@@ -2677,9 +2677,9 @@ msgstr "您的业务情况"
 
 #: page-contact.php:432
 msgid ""
-"If your inquiry relates to a company — whether you have an existing PT PMA, "
+"If your inquiry relates to a company — whether you have an existing PT&nbsp;PMA, "
 "are planning to set one up, or are reviewing an existing structure."
-msgstr "如果您的咨询与公司有关——无论您是否有现有的 PT PMA、计划设立一个，还是正在审查现有结构。"
+msgstr "如果您的咨询与公司有关——无论您是否有现有的 PT&nbsp;PMA、计划设立一个，还是正在审查现有结构。"
 
 #: page-contact.php:438
 msgid "Your Timeline"
@@ -2770,7 +2770,7 @@ msgid "Contract Services at a Glance"
 msgstr "合同服务一览"
 
 #: page-contract-drafting.php:58
-msgid "Indonesian & English (bilingual drafts available)"
+msgid "Indonesian &amp; English (bilingual drafts available)"
 msgstr "印尼语及英语（提供双语草案）"
 
 #: page-contract-drafting.php:61
@@ -2786,7 +2786,7 @@ msgid "Review Service"
 msgstr "审查服务"
 
 #: page-contract-drafting.php:66
-msgid "Yes – existing contract review & risk assessment"
+msgid "Yes – existing contract review &amp; risk assessment"
 msgstr "提供 – 现有合同审查及风险评估"
 
 #: page-contract-drafting.php:69
@@ -2818,7 +2818,7 @@ msgid "Request Contract Review"
 msgstr "申请合同审查"
 
 #: page-contract-drafting.php:96
-msgid "Types of Contracts We Draft & Review"
+msgid "Types of Contracts We Draft &amp; Review"
 msgstr "我们起草与审查的合同类型"
 
 #: page-contract-drafting.php:98
@@ -2832,7 +2832,7 @@ msgid "Business Contracts"
 msgstr "商业合同"
 
 #: page-contract-drafting.php:105
-msgid "Business & Commercial Contracts"
+msgid "Business &amp; Commercial Contracts"
 msgstr "业务及商业合同"
 
 #: page-contract-drafting.php:107
@@ -2850,7 +2850,7 @@ msgid "Service agreements"
 msgstr "服务协议"
 
 #: page-contract-drafting.php:112
-msgid "Distribution & agency agreements"
+msgid "Distribution &amp; agency agreements"
 msgstr "分销及代理协议"
 
 #: page-contract-drafting.php:113
@@ -2868,22 +2868,22 @@ msgstr "谅解备忘录 (MoU)"
 #: page-contract-drafting.php:118 page-contract-drafting.php:137
 #: page-contract-drafting.php:156 page-contract-drafting.php:175
 #: page-contract-drafting.php:194
-msgid "Get a Quote →"
-msgstr "获取报价 →"
+msgid "Get a Quote &rarr;"
+msgstr "获取报价 &rarr;"
 
 #: page-contract-drafting.php:123
-msgid "Corporate & Investment"
+msgid "Corporate &amp; Investment"
 msgstr "公司与投资"
 
 #: page-contract-drafting.php:124
-msgid "Shareholder & Investment Agreements"
+msgid "Shareholder &amp; Investment Agreements"
 msgstr "股东与投资协议"
 
 #: page-contract-drafting.php:126
 msgid ""
-"Critical legal documents for PT PMA companies and foreign investors to "
+"Critical legal documents for PT&nbsp;PMA companies and foreign investors to "
 "protect ownership rights, decision-making powers, and exit arrangements."
-msgstr "PT PMA 公司和外国投资者保护所有权、决策权和退出安排的关键法律文件。"
+msgstr "PT&nbsp;PMA 公司和外国投资者保护所有权、决策权和退出安排的关键法律文件。"
 
 #: page-contract-drafting.php:129
 msgid "Shareholder agreements (SHA)"
@@ -2914,7 +2914,7 @@ msgid "Partnership"
 msgstr "合伙"
 
 #: page-contract-drafting.php:143
-msgid "Partnership & Collaboration Agreements"
+msgid "Partnership &amp; Collaboration Agreements"
 msgstr "合伙与合作协议"
 
 #: page-contract-drafting.php:145
@@ -2948,14 +2948,14 @@ msgid "Profit participation agreements"
 msgstr "利润参与协议"
 
 #: page-contract-drafting.php:162
-msgid "Employment & HR Contracts"
+msgid "Employment &amp; HR Contracts"
 msgstr "雇佣与人力资源合同"
 
 #: page-contract-drafting.php:164
 msgid ""
 "Legally compliant employment contracts and HR agreements for Indonesian "
-"employees and foreign workers employed by PT PMA companies."
-msgstr "适用于 PT PMA 公司聘用的印尼员工和外籍劳工的合法合规雇佣合同及人力资源协议。"
+"employees and foreign workers employed by PT&nbsp;PMA companies."
+msgstr "适用于 PT&nbsp;PMA 公司聘用的印尼员工和外籍劳工的合法合规雇佣合同及人力资源协议。"
 
 #: page-contract-drafting.php:167
 msgid "Employment agreements (PKWT / PKWTT)"
@@ -2970,7 +2970,7 @@ msgid "Director service agreements"
 msgstr "董事服务协议"
 
 #: page-contract-drafting.php:170
-msgid "Non-compete & confidentiality clauses"
+msgid "Non-compete &amp; confidentiality clauses"
 msgstr "竞业禁止及保密条款"
 
 #: page-contract-drafting.php:171
@@ -2982,11 +2982,11 @@ msgid "Severance calculation advice"
 msgstr "遣散费计算建议"
 
 #: page-contract-drafting.php:180
-msgid "Property & Lease"
+msgid "Property &amp; Lease"
 msgstr "财产与租赁"
 
 #: page-contract-drafting.php:181
-msgid "Property & Lease Agreements"
+msgid "Property &amp; Lease Agreements"
 msgstr "财产与租赁协议"
 
 #: page-contract-drafting.php:183
@@ -3020,7 +3020,7 @@ msgid "Lease renewal terms"
 msgstr "租赁续期条款"
 
 #: page-contract-drafting.php:200
-msgid "Existing Contract Review & Risk Assessment"
+msgid "Existing Contract Review &amp; Risk Assessment"
 msgstr "现有合同审查与风险评估"
 
 #: page-contract-drafting.php:202
@@ -3042,7 +3042,7 @@ msgid "Enforceability analysis (Indonesian law)"
 msgstr "可执行性分析（印尼法律）"
 
 #: page-contract-drafting.php:208
-msgid "Red flag identification & explanation"
+msgid "Red flag identification &amp; explanation"
 msgstr "危险信号识别与解释"
 
 #: page-contract-drafting.php:209
@@ -3054,8 +3054,8 @@ msgid "Plain-English legal summary"
 msgstr "通俗易懂的英语法律摘要"
 
 #: page-contract-drafting.php:213
-msgid "Submit for Review →"
-msgstr "提交审查 →"
+msgid "Submit for Review &rarr;"
+msgstr "提交审查 &rarr;"
 
 #: page-contract-drafting.php:227
 msgid "Our Contract Drafting Process"
@@ -3101,7 +3101,7 @@ msgid ""
 msgstr "我们的律师准备初始合同草案，纳入所有商定的条款、法律保护、争端解决机制和与印尼法律一致的管辖法律规定。"
 
 #: page-contract-drafting.php:260
-msgid "Client Review & Revision"
+msgid "Client Review &amp; Revision"
 msgstr "客户审查与修订"
 
 #: page-contract-drafting.php:262
@@ -3250,7 +3250,7 @@ msgid "Enforceability of key clauses"
 msgstr "关键条款的可执行性"
 
 #: page-contract-drafting.php:377
-msgid "Governing law & jurisdiction issues"
+msgid "Governing law &amp; jurisdiction issues"
 msgstr "管辖法律与管辖权问题"
 
 #: page-contract-drafting.php:378
@@ -3262,7 +3262,7 @@ msgid "Dispute resolution mechanism"
 msgstr "争议解决机制"
 
 #: page-contract-drafting.php:380
-msgid "Termination & exit rights"
+msgid "Termination &amp; exit rights"
 msgstr "终止与退出权利"
 
 #: page-contract-drafting.php:381
@@ -3422,16 +3422,16 @@ msgstr "外国投资者的关键投资法规"
 #: page-foreign-investment.php:98
 msgid ""
 "The following regulatory requirements apply to most foreign investors "
-"establishing or operating a business in Indonesia through a PT PMA structure."
-msgstr "以下监管要求适用于大多数通过 PT PMA 结构在印尼设立或经营业务的外国投资者。"
+"establishing or operating a business in Indonesia through a PT&nbsp;PMA structure."
+msgstr "以下监管要求适用于大多数通过 PT&nbsp;PMA 结构在印尼设立或经营业务的外国投资者。"
 
 #: page-foreign-investment.php:107
 msgid ""
-"All businesses in Indonesia, including PT PMA companies, must be registered "
+"All businesses in Indonesia, including PT&nbsp;PMA companies, must be registered "
 "through the Online Single Submission (OSS) system to obtain a Business "
 "Identity Number (NIB — Nomor Induk Berusaha). The NIB is the primary "
 "business registration document and prerequisite for all further licences."
-msgstr "印尼的所有企业，包括 PT PMA 公司，都必须通过在线单次提交 (OSS) 系统注册，以获得商业身份识别号码 (NIB — Nomor Induk Berusaha)。NIB 是主要的商业注册文件，也是获取所有进一步许可的先决条件。"
+msgstr "印尼的所有企业，包括 PT&nbsp;PMA 公司，都必须通过在线单次提交 (OSS) 系统注册，以获得商业身份识别号码 (NIB — Nomor Induk Berusaha)。NIB 是主要的商业注册文件，也是获取所有进一步许可的先决条件。"
 
 #: page-foreign-investment.php:113
 msgid "LKPM Investment Reporting"
@@ -3439,11 +3439,11 @@ msgstr "LKPM 投资报告"
 
 #: page-foreign-investment.php:115
 msgid ""
-"PT PMA companies are required to submit the <strong>LKPM</strong> (Laporan "
+"PT&nbsp;PMA companies are required to submit the <strong>LKPM</strong> (Laporan "
 "Kegiatan Penanaman Modal — Investment Activity Report) to BKPM/OSS on a "
 "quarterly and annual basis. Failure to submit results in administrative "
 "sanctions and may affect the company's investment registration status."
-msgstr "PT PMA 公司必须每季度和每年向 BKPM/OSS 提交 <strong>LKPM</strong>（Laporan Kegiatan Penanaman Modal — 投资活动报告）。未提交将导致行政制裁，并可能影响公司的投资注册状态。"
+msgstr "PT&nbsp;PMA 公司必须每季度和每年向 BKPM/OSS 提交 <strong>LKPM</strong>（Laporan Kegiatan Penanaman Modal — 投资活动报告）。未提交将导致行政制裁，并可能影响公司的投资注册状态。"
 
 #: page-foreign-investment.php:121
 msgid "Minimum Investment Obligation"
@@ -3451,12 +3451,12 @@ msgstr "最低投资义务"
 
 #: page-foreign-investment.php:123
 msgid ""
-"Foreign investment companies (PT PMA) must have a minimum investment plan of "
+"Foreign investment companies (PT&nbsp;PMA) must have a minimum investment plan of "
 "<strong>IDR 10 billion</strong> per business field (KBLI code) registered "
 "with OSS. Additionally, a minimum paid-up capital of <strong>IDR 2.5 "
 "billion</strong> must be injected and evidenced in the company's Indonesian "
 "bank account."
-msgstr "外商投资公司 (PT PMA) 在 OSS 注册的每个业务领域 (KBLI 代码) 必须有至少 <strong>100 亿印尼盾</strong> 的投资计划。此外，必须向公司的印尼银行账户注入并证明至少 <strong>25 亿印尼盾</strong> 的实缴资本。"
+msgstr "外商投资公司 (PT&nbsp;PMA) 在 OSS 注册的每个业务领域 (KBLI 代码) 必须有至少 <strong>100 亿印尼盾</strong> 的投资计划。此外，必须向公司的印尼银行账户注入并证明至少 <strong>25 亿印尼盾</strong> 的实缴资本。"
 
 #: page-foreign-investment.php:129
 msgid "BKPM Foreign Investment Notification"
@@ -3476,11 +3476,11 @@ msgstr "外籍劳工使用计划 (RPTKA)"
 
 #: page-foreign-investment.php:139
 msgid ""
-"PT PMA companies that wish to employ foreign workers must obtain approval "
+"PT&nbsp;PMA companies that wish to employ foreign workers must obtain approval "
 "for a Foreign Worker Utilisation Plan (<strong>RPTKA</strong>) from the "
 "Ministry of Manpower. Each foreign worker must then obtain a Work Permit "
 "(IMTA) before beginning employment."
-msgstr "希望雇佣外籍劳工的 PT PMA 公司必须获得人力部批准的外籍劳工使用计划 (<strong>RPTKA</strong>)。然后每位外籍劳工必须在开始工作前获得工作许可证 (IMTA)。"
+msgstr "希望雇佣外籍劳工的 PT&nbsp;PMA 公司必须获得人力部批准的外籍劳工使用计划 (<strong>RPTKA</strong>)。然后每位外籍劳工必须在开始工作前获得工作许可证 (IMTA)。"
 
 #: page-foreign-investment.php:145
 msgid "Indonesian Tax Obligations"
@@ -3488,11 +3488,11 @@ msgstr "印尼税务义务"
 
 #: page-foreign-investment.php:147
 msgid ""
-"PT PMA companies are subject to Indonesian corporate income tax (25%), Value "
+"PT&nbsp;PMA companies are subject to Indonesian corporate income tax (25%), Value "
 "Added Tax (VAT — 11%), and withholding tax obligations. Annual tax returns "
 "must be filed with the Directorate General of Taxation. We advise on tax "
 "structure optimisation within the legal framework."
-msgstr "PT PMA 公司需缴纳印尼企业所得税（25%）、增值税（VAT — 11%）和预扣税。年度税务申报必须向税务总局提交。我们就法律框架内的税务结构优化提供建议。"
+msgstr "PT&nbsp;PMA 公司需缴纳印尼企业所得税（25%）、增值税（VAT — 11%）和预扣税。年度税务申报必须向税务总局提交。我们就法律框架内的税务结构优化提供建议。"
 
 #: page-foreign-investment.php:161
 msgid "Foreign Ownership Limits by Sector"
@@ -3620,15 +3620,15 @@ msgid ""
 msgstr "<strong>⚠️ 重要免责声明：</strong> 印尼政府会定期更新正面投资清单。特定领域的规则也可能受附加条件、许可和合作要求的约束。在致力于投资结构之前，请务必通过法律咨询确认您特定商业领域的当前所有权限制。"
 
 #: page-foreign-investment.php:223
-msgid "Ongoing Compliance Obligations for PT PMA"
-msgstr "PT PMA 的持续合规义务"
+msgid "Ongoing Compliance Obligations for PT&nbsp;PMA"
+msgstr "PT&nbsp;PMA 的持续合规义务"
 
 #: page-foreign-investment.php:225
 msgid ""
-"Once a PT PMA is established, foreign investors have ongoing legal and "
+"Once a PT&nbsp;PMA is established, foreign investors have ongoing legal and "
 "regulatory obligations that must be maintained to keep the company in good "
 "standing."
-msgstr "一旦设立了 PT PMA，外国投资者就有持续的法律和监管义务必须履行，以保持公司的良好信誉。"
+msgstr "一旦设立了 PT&nbsp;PMA，外国投资者就有持续的法律和监管义务必须履行，以保持公司的良好信誉。"
 
 #: page-foreign-investment.php:233
 msgid "Quarterly LKPM Reports"
@@ -3666,10 +3666,10 @@ msgstr "年度企业所得税申报"
 
 #: page-foreign-investment.php:257
 msgid ""
-"PT PMA companies must file an annual corporate income tax return (SPT Badan) "
+"PT&nbsp;PMA companies must file an annual corporate income tax return (SPT Badan) "
 "with the Directorate General of Taxation (DJP). Monthly tax payments may "
 "also be required depending on revenue activity."
-msgstr "PT PMA 公司必须向税务总局 (DJP) 提交年度企业所得税申报表 (SPT Badan)。根据收入活动，也可能需要进行每月纳税。"
+msgstr "PT&nbsp;PMA 公司必须向税务总局 (DJP) 提交年度企业所得税申报表 (SPT Badan)。根据收入活动，也可能需要进行每月纳税。"
 
 #: page-foreign-investment.php:259
 msgid "Deadline: April 30 each year"
@@ -3681,17 +3681,17 @@ msgstr "年度股东大会 (GMS)"
 
 #: page-foreign-investment.php:268
 msgid ""
-"Indonesian company law requires PT PMA companies to hold an Annual General "
+"Indonesian company law requires PT&nbsp;PMA companies to hold an Annual General "
 "Meeting of Shareholders (RUPS Tahunan) to approve financial statements, "
 "ratify director actions, and make key corporate decisions."
-msgstr "印尼公司法要求 PT PMA 公司召开年度股东大会 (RUPS Tahunan)，以批准财务报表、批准董事行为并做出关键公司决策。"
+msgstr "印尼公司法要求 PT&nbsp;PMA 公司召开年度股东大会 (RUPS Tahunan)，以批准财务报表、批准董事行为并做出关键公司决策。"
 
 #: page-foreign-investment.php:270
 msgid "Required annually within 6 months of fiscal year end"
 msgstr "要求每年在财政年度结束后 6 个月内进行"
 
 #: page-foreign-investment.php:277
-msgid "NIB & Licence Renewal"
+msgid "NIB &amp; Licence Renewal"
 msgstr "NIB 与执照续期"
 
 #: page-foreign-investment.php:279
@@ -3802,8 +3802,8 @@ msgid ""
 msgstr "使用印尼国民作为“代持”股东代表外国投资者持有股份<strong>在印尼法律下是非法的</strong>。代持人可以合法接管公司、转让股份或解散业务。在这些情况下，外国投资者没有法律追索权。"
 
 #: page-foreign-investment.php:369 page-foreign-investment.php:380
-msgid "Legal Risk Details →"
-msgstr "法律风险详情 →"
+msgid "Legal Risk Details &rarr;"
+msgstr "法律风险详情 &rarr;"
 
 #: page-foreign-investment.php:375 page-legal-risk.php:311
 msgid "Director Removal Without Protection"
@@ -3835,8 +3835,8 @@ msgid ""
 msgstr "在对外商投资受限或禁止的领域开展业务，或超过允许的外资所有权比例，可能导致吊销执照、强制撤资和处罚。在投资前，请务必核实该领域的资格。"
 
 #: page-foreign-investment.php:391 page-legal-risk.php:249 page-pt-pma.php:566
-msgid "Get Legal Advice →"
-msgstr "获取法律建议 →"
+msgid "Get Legal Advice &rarr;"
+msgstr "获取法律建议 &rarr;"
 
 #: page-foreign-investment.php:397
 msgid "LKPM Non-Compliance"
@@ -3845,14 +3845,14 @@ msgstr "LKPM 不合规"
 #: page-foreign-investment.php:399
 msgid ""
 "Failure to file LKPM reports results in administrative warnings and may lead "
-"to investment registration suspension. PT PMA companies that fail LKPM "
+"to investment registration suspension. PT&nbsp;PMA companies that fail LKPM "
 "compliance may face difficulties renewing business licences and Investor "
 "KITAS."
-msgstr "未能提交 LKPM 报告会导致行政警告，并可能导致投资注册暂停。在 LKPM 合规方面失败的 PT PMA 公司可能在更新营业执照和投资者 KITAS 时面临困难。"
+msgstr "未能提交 LKPM 报告会导致行政警告，并可能导致投资注册暂停。在 LKPM 合规方面失败的 PT&nbsp;PMA 公司可能在更新营业执照和投资者 KITAS 时面临困难。"
 
 #: page-foreign-investment.php:402
-msgid "Compliance Support →"
-msgstr "合规支持 →"
+msgid "Compliance Support &rarr;"
+msgstr "合规支持 &rarr;"
 
 #: page-foreign-investment.php:408
 msgid "Inadequate Shareholder Agreements"
@@ -3860,15 +3860,15 @@ msgstr "不充分的股东协议"
 
 #: page-foreign-investment.php:410
 msgid ""
-"A PT PMA operating without a comprehensive shareholder agreement leaves the "
+"A PT&nbsp;PMA operating without a comprehensive shareholder agreement leaves the "
 "foreign investor's rights (dividend rights, voting rights, exit rights) "
 "unprotected. Disputes become far more difficult to resolve without this "
 "document."
-msgstr "在没有全面的股东协议的情况下运营的 PT PMA，会使外国投资者的权利（分红权、投票权、退出权）得不到保护。如果没有这份文件，争议将变得更加难以解决。"
+msgstr "在没有全面的股东协议的情况下运营的 PT&nbsp;PMA，会使外国投资者的权利（分红权、投票权、退出权）得不到保护。如果没有这份文件，争议将变得更加难以解决。"
 
 #: page-foreign-investment.php:413
-msgid "Contract Drafting →"
-msgstr "合同起草 →"
+msgid "Contract Drafting &rarr;"
+msgstr "合同起草 &rarr;"
 
 #: page-foreign-investment.php:418
 msgid "Compliance Risk"
@@ -3883,8 +3883,8 @@ msgid ""
 "Failure to properly inject and document the minimum paid-up capital creates "
 "compliance issues with BKPM and may trigger a review of the company's "
 "investment registration — potentially affecting all licences and permits "
-"linked to the PT PMA."
-msgstr "未能正确注入并记录最低实缴资本会在 BKPM 造成合规问题，并可能引发对公司投资注册的审查——从而潜在地影响与 PT PMA 相关的所有执照和许可。"
+"linked to the PT&nbsp;PMA."
+msgstr "未能正确注入并记录最低实缴资本会在 BKPM 造成合规问题，并可能引发对公司投资注册的审查——从而潜在地影响与 PT&nbsp;PMA 相关的所有执照和许可。"
 
 #: page-foreign-investment.php:443
 msgid ""
@@ -3930,7 +3930,7 @@ msgid "What's Inside the Guide"
 msgstr "指南中有什么"
 
 #: page-guide.php:40
-msgid "How to Start & Protect Your Business in Indonesia"
+msgid "How to Start &amp; Protect Your Business in Indonesia"
 msgstr "如何在印尼开启并保护您的业务"
 
 #: page-guide.php:42
@@ -3945,10 +3945,10 @@ msgid ""
 "Whether you are setting up a PT PMA, applying for an Investor KITAS, or "
 "reviewing your existing business structure — this guide provides a practical "
 "legal foundation to help you make informed decisions."
-msgstr "无论您是在设立 PT PMA、申请投资者 KITAS，还是正在审查您现有的业务结构——本指南均提供了一个实用的法律基础，以帮助您做出明智的决策。"
+msgstr "无论您是在设立 PT&nbsp;PMA、申请投资者 KITAS，还是正在审查您现有的业务结构——本指南均提供了一个实用的法律基础，以帮助您做出明智的决策。"
 
 #: page-guide.php:54
-msgid "Visa & KITAS Basics"
+msgid "Visa &amp; KITAS Basics"
 msgstr "签证与 KITAS 基础知识"
 
 #: page-guide.php:56
@@ -3970,14 +3970,14 @@ msgid ""
 msgstr "外资所有权规则、正面投资清单，以及哪些领域允许 100% 外商投资的概述。"
 
 #: page-guide.php:75
-msgid "Understanding PT PMA – The Foreign Investment Company"
-msgstr "了解 PT PMA – 外商投资公司"
+msgid "Understanding PT&nbsp;PMA – The Foreign Investment Company"
+msgstr "了解 PT&nbsp;PMA – 外商投资公司"
 
 #: page-guide.php:76
 msgid ""
-"What a PT PMA is, how it works, minimum investment requirements, and the "
+"What a PT&nbsp;PMA is, how it works, minimum investment requirements, and the "
 "basic ownership and governance structure."
-msgstr "PT PMA 是什么，它是如何运作的，最低投资要求，以及基本的所有权和治理结构。"
+msgstr "PT&nbsp;PMA 是什么，它是如何运作的，最低投资要求，以及基本的所有权和治理结构。"
 
 #: page-guide.php:83
 msgid "The Nominee Shareholder Trap"
@@ -3990,7 +3990,7 @@ msgid ""
 msgstr "为什么使用印尼代持股东是非法的，它如何使您的公司处于危险之中，以及该怎么做。"
 
 #: page-guide.php:91
-msgid "Director & Shareholder Rights Protection"
+msgid "Director &amp; Shareholder Rights Protection"
 msgstr "董事与股东权利保护"
 
 #: page-guide.php:92
@@ -4000,7 +4000,7 @@ msgid ""
 msgstr "外国投资者是如何从他们自己的公司中被罢免的，以及需要哪些法律文件来防止这种情况的发生。"
 
 #: page-guide.php:99
-msgid "Visa & KITAS Basics for Foreign Investors"
+msgid "Visa &amp; KITAS Basics for Foreign Investors"
 msgstr "面向外国投资者的签证与 KITAS 基础知识"
 
 #: page-guide.php:100
@@ -4132,9 +4132,9 @@ msgstr "外国企业家"
 
 #: page-guide.php:260
 msgid ""
-"Considering setting up a PT PMA or already operating a foreign-owned "
+"Considering setting up a PT&nbsp;PMA or already operating a foreign-owned "
 "business in Indonesia and want to understand your legal rights and risks."
-msgstr "考虑设立 PT PMA 或已经在印尼经营外资企业，并希望了解您的法律权利和风险。"
+msgstr "考虑设立 PT&nbsp;PMA 或已经在印尼经营外资企业，并希望了解您的法律权利和风险。"
 
 #: page-guide.php:266
 msgid "Foreign Investors"
@@ -4142,9 +4142,9 @@ msgstr "外国投资者"
 
 #: page-guide.php:268
 msgid ""
-"Investing capital into an Indonesian business or PT PMA and want to ensure "
+"Investing capital into an Indonesian business or PT&nbsp;PMA and want to ensure "
 "your investment is legally protected against common risks."
-msgstr "将资本投入到印尼企业或 PT PMA 中，并希望确保您的投资受到合法保护，以应对常见风险。"
+msgstr "将资本投入到印尼企业或 PT&nbsp;PMA 中，并希望确保您的投资受到合法保护，以应对常见风险。"
 
 #: page-guide.php:274
 msgid "Expatriates"
@@ -4214,9 +4214,9 @@ msgstr "准备好在印尼设立您的外资公司了吗？我们的律师将管
 
 #: page-guide.php:359
 msgid ""
-"Get your legal stay permit as a foreign shareholder in a PT PMA. We handle "
+"Get your legal stay permit as a foreign shareholder in a PT&nbsp;PMA. We handle "
 "the full application."
-msgstr "作为 PT PMA 的外籍股东获取您的合法居留许可。我们处理完整的申请。"
+msgstr "作为 PT&nbsp;PMA 的外籍股东获取您的合法居留许可。我们处理完整的申请。"
 
 #: page-guide.php:365
 msgid ""
@@ -4244,7 +4244,7 @@ msgid ""
 "Legal support for foreign nationals who own shares in a PT PMA and wish "
 "to reside legally in Indonesia as an investor. Handled by a licensed "
 "Indonesian lawyer."
-msgstr "为在 PT PMA 拥有股份且希望作为投资者在印尼合法居留的外国人提供法律支持。由印尼执业律师处理。"
+msgstr "为在 PT&nbsp;PMA 拥有股份且希望作为投资者在印尼合法居留的外国人提供法律支持。由印尼执业律师处理。"
 
 #: page-investor-visa.php:26
 msgid "Book Investor Visa Consultation"
@@ -4260,7 +4260,7 @@ msgid ""
 "Terbatas – Temporary Stay Permit) issued specifically to foreign nationals "
 "who hold a valid <strong>shareholder position in a PT PMA</strong> "
 "(foreign-owned limited liability company) registered in Indonesia."
-msgstr "<strong>投资者 KITAS</strong> 是一种专为在印尼注册的 <strong>PT PMA</strong>（外资有限责任公司）中拥有有效<strong>股东职位</strong>的外国人颁发的 KITAS（Kartu Izin Tinggal Terbatas – 临时居留许可）。"
+msgstr "<strong>投资者 KITAS</strong> 是一种专为在印尼注册的 <strong>PT&nbsp;PMA</strong>（外资有限责任公司）中拥有有效<strong>股东职位</strong>的外国人颁发的 KITAS（Kartu Izin Tinggal Terbatas – 临时居留许可）。"
 
 #: page-investor-visa.php:50
 msgid ""
@@ -4283,7 +4283,7 @@ msgid ""
 "— or set one up simultaneously — to qualify for an Investor KITAS. Our "
 "office can assist with both the company setup and the Investor KITAS "
 "application as a combined service."
-msgstr "<strong>💡 关键点：</strong> 您必须已经注册了一家 PT PMA——或者同时设立一家——才有资格申请投资者 KITAS。我们的办公室可将公司设立与投资者 KITAS 申请作为联合服务协助完成。"
+msgstr "<strong>💡 关键点：</strong> 您必须已经注册了一家 PT&nbsp;PMA——或者同时设立一家——才有资格申请投资者 KITAS。我们的办公室可将公司设立与投资者 KITAS 申请作为联合服务协助完成。"
 
 #: page-investor-visa.php:62
 msgid "Investor KITAS at a Glance"
@@ -4294,8 +4294,8 @@ msgid "Basis"
 msgstr "依据"
 
 #: page-investor-visa.php:66
-msgid "PT PMA Shareholder Position (BKPM/OSS)"
-msgstr "PT PMA 股东职位 (BKPM/OSS)"
+msgid "PT&nbsp;PMA Shareholder Position (BKPM/OSS)"
+msgstr "PT&nbsp;PMA 股东职位 (BKPM/OSS)"
 
 #: page-investor-visa.php:69 page-kitap.php:65 page-kitas.php:71
 msgid "Validity"
@@ -4322,8 +4322,8 @@ msgid "Yes – with Multiple Re-Entry Permit"
 msgstr "是 – 带有多次往返许可 (MERP)"
 
 #: page-investor-visa.php:81
-msgid "Linked to PT PMA?"
-msgstr "是否关联至 PT PMA？"
+msgid "Linked to PT&nbsp;PMA?"
+msgstr "是否关联至 PT&nbsp;PMA？"
 
 #: page-investor-visa.php:82
 msgid "Yes – active company required"
@@ -4342,18 +4342,18 @@ msgid "Get a Free Assessment"
 msgstr "获取免费评估"
 
 #: page-investor-visa.php:105
-msgid "The Investor KITAS & PT PMA Connection"
-msgstr "投资者 KITAS 与 PT PMA 的联系"
+msgid "The Investor KITAS &amp; PT&nbsp;PMA Connection"
+msgstr "投资者 KITAS 与 PT&nbsp;PMA 的联系"
 
 #: page-investor-visa.php:107
 msgid ""
 "The Investor KITAS is directly linked to your PT PMA company "
 "registration. Understanding this connection is essential before applying."
-msgstr "投资者 KITAS 直接与您的 PT PMA 公司注册相关联。在申请前了解这种联系是必不可少的。"
+msgstr "投资者 KITAS 直接与您的 PT&nbsp;PMA 公司注册相关联。在申请前了解这种联系是必不可少的。"
 
 #: page-investor-visa.php:114
-msgid "Step 1 – Set Up PT PMA"
-msgstr "第 1 步 – 设立 PT PMA"
+msgid "Step 1 – Set Up PT&nbsp;PMA"
+msgstr "第 1 步 – 设立 PT&nbsp;PMA"
 
 #: page-investor-visa.php:116
 msgid ""
@@ -4361,7 +4361,7 @@ msgid ""
 "investment authority (BKPM) and the OSS system. The foreign national "
 "applying for an Investor KITAS must be a registered shareholder in the "
 "company."
-msgstr "PT PMA（外资公司）必须在印尼投资权威机构 (BKPM) 和 OSS 系统注册。申请投资者 KITAS 的外国人必须是该公司的注册股东。"
+msgstr "PT&nbsp;PMA（外资公司）必须在印尼投资权威机构 (BKPM) 和 OSS 系统注册。申请投资者 KITAS 的外国人必须是该公司的注册股东。"
 
 #: page-investor-visa.php:129
 msgid "Step 2 – Investor Registration (OSS/BKPM)"
@@ -4384,7 +4384,7 @@ msgid ""
 "With the PT PMA documents, OSS registration, and BKPM investor status "
 "in place, the Investor KITAS application can be submitted to the Directorate "
 "General of Immigration. Our lawyer handles the entire application."
-msgstr "随着 PT PMA 文件、OSS 注册及 BKPM 投资者身份到位，投资者 KITAS 申请可提交至移民总局。我们的律师处理整个申请。"
+msgstr "随着 PT&nbsp;PMA 文件、OSS 注册及 BKPM 投资者身份到位，投资者 KITAS 申请可提交至移民总局。我们的律师处理整个申请。"
 
 #: page-investor-visa.php:148
 msgid ""
@@ -4392,11 +4392,11 @@ msgid ""
 "PT PMA, our office can assist with both the company registration and "
 "Investor KITAS application simultaneously — reducing the total time and "
 "coordination required."
-msgstr "<strong>📌 提供联合服务：</strong> 如果您还没有 PT PMA，我们的办公室可同时协助公司注册及投资者 KITAS 申请——减少所需的总时间与协调。"
+msgstr "<strong>📌 提供联合服务：</strong> 如果您还没有 PT&nbsp;PMA，我们的办公室可同时协助公司注册及投资者 KITAS 申请——减少所需的总时间与协调。"
 
 #: page-investor-visa.php:151
-msgid "Learn about PT PMA Setup →"
-msgstr "了解 PT PMA 设立 →"
+msgid "Learn about PT&nbsp;PMA Setup &rarr;"
+msgstr "了解 PT&nbsp;PMA 设立 &rarr;"
 
 #: page-investor-visa.php:164
 msgid "Investor KITAS Requirements"
@@ -4438,12 +4438,12 @@ msgid "Health insurance valid in Indonesia"
 msgstr "在印尼有效的健康保险"
 
 #: page-investor-visa.php:187
-msgid "Company / PT PMA Documents"
-msgstr "公司 / PT PMA 文件"
+msgid "Company / PT&nbsp;PMA Documents"
+msgstr "公司 / PT&nbsp;PMA 文件"
 
 #: page-investor-visa.php:190
-msgid "Notarised deed of establishment (Akta Pendirian) of PT PMA"
-msgstr "PT PMA 经公证的设立契约 (Akta Pendirian)"
+msgid "Notarised deed of establishment (Akta Pendirian) of PT&nbsp;PMA"
+msgstr "PT&nbsp;PMA 经公证的设立契约 (Akta Pendirian)"
 
 #: page-investor-visa.php:191
 msgid "Ministry of Law and Human Rights approval (SK Kemenkumham)"
@@ -4478,16 +4478,16 @@ msgid "OSS investor-level account confirmation"
 msgstr "OSS 投资者级别账户确认"
 
 #: page-investor-visa.php:206
-msgid "Minimum investment fulfilment evidence (IDR 10 billion for PT PMA)"
-msgstr "最低投资完成证据（PT PMA 需 100 亿印尼盾）"
+msgid "Minimum investment fulfilment evidence (IDR 10 billion for PT&nbsp;PMA)"
+msgstr "最低投资完成证据（PT&nbsp;PMA 需 100 亿印尼盾）"
 
 #: page-investor-visa.php:207
 msgid "Company bank account statement (capital injection proof)"
 msgstr "公司银行账户对账单（注资证明）"
 
 #: page-investor-visa.php:208
-msgid "Sponsor guarantee letter from the PT PMA"
-msgstr "PT PMA 提供的担保函"
+msgid "Sponsor guarantee letter from the PT&nbsp;PMA"
+msgstr "PT&nbsp;PMA 提供的担保函"
 
 #: page-investor-visa.php:209
 msgid "Director approval / board resolution for sponsorship"
@@ -4501,7 +4501,7 @@ msgid ""
 "registered with BKPM/OSS. However, specific requirements vary by sector and "
 "business type. We advise on the correct structure for your specific business "
 "during consultation."
-msgstr "<strong>⚠️ 最低投资：</strong> PT PMA 公司通常要求在 BKPM/OSS 注册的投资计划中至少具有 <strong>100 亿印尼盾</strong>（约 65 万美元）的投资价值。然而，具体要求因领域和业务类型而异。我们在咨询期间就适合您具体业务的正确结构提供建议。"
+msgstr "<strong>⚠️ 最低投资：</strong> PT&nbsp;PMA 公司通常要求在 BKPM/OSS 注册的投资计划中至少具有 <strong>100 亿印尼盾</strong>（约 65 万美元）的投资价值。然而，具体要求因领域和业务类型而异。我们在咨询期间就适合您具体业务的正确结构提供建议。"
 
 #: page-investor-visa.php:229
 msgid "Investor KITAS Application Process"
@@ -4517,7 +4517,7 @@ msgstr "一个由律师管理的结构化流程——从公司验证到许可发
 msgid ""
 "We review your PT PMA status, shareholder position, and OSS/BKPM "
 "registration to confirm Investor KITAS eligibility."
-msgstr "我们审查您的 PT PMA 状态、股东职位以及 OSS/BKPM 注册，以确认投资者 KITAS 资格。"
+msgstr "我们审查您的 PT&nbsp;PMA 状态、股东职位以及 OSS/BKPM 注册，以确认投资者 KITAS 资格。"
 
 #: page-investor-visa.php:246 page-kitap.php:270
 msgid "Document Preparation"
@@ -4586,8 +4586,8 @@ msgid ""
 msgstr "一些外国投资者使用印尼代持人（当地个人）作为其公司的“代理”股东。这种做法带有重大的法律风险——公司可能并不真正属于外国投资者。通过代持结构发放的投资者 KITAS 可能会面临并发症。"
 
 #: page-investor-visa.php:311
-msgid "Learn About Legal Risks →"
-msgstr "了解法律风险 →"
+msgid "Learn About Legal Risks &rarr;"
+msgstr "了解法律风险 &rarr;"
 
 #: page-investor-visa.php:316
 msgid "KITAS is Tied to the Company"
@@ -4599,7 +4599,7 @@ msgid ""
 "position is removed, your Investor KITAS will be affected and may be "
 "cancelled by immigration authorities. Keeping your company legally active is "
 "essential to maintaining your Investor KITAS validity."
-msgstr "如果您的 PT PMA 被注销、变为非活跃状态，或者您的股东职位被撤销，您的投资者 KITAS 将受到影响，并可能被移民局取消。保持您的公司在法律上的活跃状态，对维持您投资者 KITAS 的有效性至关重要。"
+msgstr "如果您的 PT&nbsp;PMA 被注销、变为非活跃状态，或者您的股东职位被撤销，您的投资者 KITAS 将受到影响，并可能被移民局取消。保持您的公司在法律上的活跃状态，对维持您投资者 KITAS 的有效性至关重要。"
 
 #: page-investor-visa.php:324
 msgid "LKPM Reporting Required"
@@ -4612,7 +4612,7 @@ msgid ""
 "comply may result in penalties and affect the Investor KITAS renewal. Our "
 "office monitors and manages LKPM reporting as part of our ongoing legal "
 "support."
-msgstr "持有活跃投资者 KITAS 的 PT PMA 公司需每季度向 BKPM/OSS 提交 LKPM（投资活动报告）。未能遵守可能导致处罚，并影响投资者 KITAS 的续期。我们的办公室会作为持续法律支持的一部分，监控并管理 LKPM 报告。"
+msgstr "持有活跃投资者 KITAS 的 PT&nbsp;PMA 公司需每季度向 BKPM/OSS 提交 LKPM（投资活动报告）。未能遵守可能导致处罚，并影响投资者 KITAS 的续期。我们的办公室会作为持续法律支持的一部分，监控并管理 LKPM 报告。"
 
 #: page-investor-visa.php:342
 msgid "Is an Investor KITAS Right for You?"
@@ -4625,7 +4625,7 @@ msgstr "如果以下任何情况适用于您，投资者 KITAS 就是最佳选�
 
 #: page-investor-visa.php:351
 msgid "You own shares in a registered PT PMA in Indonesia"
-msgstr "您在印尼注册的 PT PMA 中拥有股份"
+msgstr "您在印尼注册的 PT&nbsp;PMA 中拥有股份"
 
 #: page-investor-visa.php:356
 msgid "You want to live in Indonesia and actively manage your business"
@@ -4634,7 +4634,7 @@ msgstr "您想在印尼生活并积极管理您的业务"
 #: page-investor-visa.php:361
 msgid ""
 "You are setting up a PT PMA and need residency alongside the company"
-msgstr "您正在设立 PT PMA 并需要随公司的居留权"
+msgstr "您正在设立 PT&nbsp;PMA 并需要随公司的居留权"
 
 #: page-investor-visa.php:366
 msgid "You want a legally sound residency path without a separate work permit"
@@ -4689,10 +4689,10 @@ msgstr "准备好申请您的投资者 KITAS 了吗？"
 
 #: page-investor-visa.php:440
 msgid ""
-"Our licensed lawyer will review your PT PMA status, confirm your Investor "
+"Our licensed lawyer will review your PT&nbsp;PMA status, confirm your Investor "
 "KITAS eligibility, and manage the complete application process — from VITAS "
 "to permit issuance."
-msgstr "我们的执业律师将审查您的 PT PMA 状态，确认您的投资者 KITAS 资格，并管理完整的申请流程——从 VITAS 到许可发放。"
+msgstr "我们的执业律师将审查您的 PT&nbsp;PMA 状态，确认您的投资者 KITAS 资格，并管理完整的申请流程——从 VITAS 到许可发放。"
 
 #: page-kitap.php:22
 msgid ""
@@ -4940,15 +4940,15 @@ msgid "All previous KITAS cards (full history)"
 msgstr "所有以前的 KITAS 卡（完整的历史记录）"
 
 #: page-kitap.php:218
-msgid "Sponsor letter or relevant PT PMA documentation"
-msgstr "担保函或相关的 PT PMA 文件"
+msgid "Sponsor letter or relevant PT&nbsp;PMA documentation"
+msgstr "担保函或相关的 PT&nbsp;PMA 文件"
 
 #: page-kitap.php:219
 msgid "Marriage certificate (for spouse category) — apostilled"
 msgstr "结婚证（针对配偶类别）—— 需办理海牙认证 (Apostille)"
 
 #: page-kitap.php:220
-msgid "Indonesian spouse's KTP & family card (KK) if applicable"
+msgid "Indonesian spouse's KTP &amp; family card (KK) if applicable"
 msgstr "印尼配偶的 KTP（身份证）和家庭卡 (KK)（如适用）"
 
 #: page-kitap.php:221
@@ -5011,7 +5011,7 @@ msgid ""
 msgstr "我们提供完整的文件核对表，并指导您获取所有必需的证书、海牙认证及担保函。"
 
 #: page-kitap.php:278
-msgid "Sponsor Letter & Telex"
+msgid "Sponsor Letter &amp; Telex"
 msgstr "担保函与电传"
 
 #: page-kitap.php:280
@@ -5051,7 +5051,7 @@ msgid ""
 msgstr "获批后，将发放您的 KITAP 卡。我们核对卡片详情并建议包括多次往返许可 (MERP) 在内的后续步骤。"
 
 #: page-kitap.php:320
-msgid "Processing Time & Key Information"
+msgid "Processing Time &amp; Key Information"
 msgstr "处理时间与关键信息"
 
 #: page-kitap.php:326
@@ -5305,10 +5305,10 @@ msgstr "持有有效的 KITAS 是任何在印尼居住且超出旅游或商务�
 #: page-kitas.php:54
 msgid ""
 "<strong>⚠️ Important:</strong> A KITAS must be applied for through a "
-"licensed Indonesian sponsor — either a company (employer/PT PMA), a "
+"licensed Indonesian sponsor — either a company (employer/PT&nbsp;PMA), a "
 "government body, or (for certain categories) an individual sponsor. Our "
 "office provides full legal support through the entire process."
-msgstr "<strong>⚠️ 重要：</strong> KITAS 必须通过合法的印尼担保人申请——无论是公司（雇主/PT PMA）、政府机构，还是（特定类别的）个人担保人。我们的办公室在此整个流程中提供完全的法律支持。"
+msgstr "<strong>⚠️ 重要：</strong> KITAS 必须通过合法的印尼担保人申请——无论是公司（雇主/PT&nbsp;PMA）、政府机构，还是（特定类别的）个人担保人。我们的办公室在此整个流程中提供完全的法律支持。"
 
 #: page-kitas.php:60
 msgid "KITAS at a Glance"
@@ -5364,11 +5364,11 @@ msgstr "根据您在印尼停留的目的，适用不同的 KITAS 类别。我�
 msgid ""
 "For foreign nationals who own shares in a PT PMA company registered in "
 "Indonesia. Requires a valid investment position through BKPM/OSS."
-msgstr "针对在印尼注册的 PT PMA 公司中拥有股份的外国人。需要通过 BKPM/OSS 获取有效的投资职位。"
+msgstr "针对在印尼注册的 PT&nbsp;PMA 公司中拥有股份的外国人。需要通过 BKPM/OSS 获取有效的投资职位。"
 
 #: page-kitas.php:117 page-pt-pma.php:357 page-pt-pma.php:579
-msgid "Investor KITAS Details →"
-msgstr "投资者 KITAS 详情 →"
+msgid "Investor KITAS Details &rarr;"
+msgstr "投资者 KITAS 详情 &rarr;"
 
 #: page-kitas.php:125
 msgid ""
@@ -5377,8 +5377,8 @@ msgid ""
 msgstr "针对受雇于印尼公司的外籍劳工。在申请前需获得人力部批准的工作许可证 (IMTA/RPTKA)。"
 
 #: page-kitas.php:128
-msgid "Ask About Working KITAS →"
-msgstr "咨询工作 KITAS →"
+msgid "Ask About Working KITAS &rarr;"
+msgstr "咨询工作 KITAS &rarr;"
 
 #: page-kitas.php:134 page-visa.php:129
 msgid "Spouse / Family KITAS"
@@ -5391,8 +5391,8 @@ msgid ""
 msgstr "针对与印尼公民结婚或作为 KITAS 持有人家属随行的外国人。需要不同的文件。"
 
 #: page-kitas.php:139
-msgid "Ask About Family KITAS →"
-msgstr "咨询家庭 KITAS →"
+msgid "Ask About Family KITAS &rarr;"
+msgstr "咨询家庭 KITAS &rarr;"
 
 #: page-kitas.php:145
 msgid "Student / Social KITAS"
@@ -5405,8 +5405,8 @@ msgid ""
 msgstr "针对在印尼学习、进行研究，或执行社会及文化任务的外国人。需要适当的担保机构。"
 
 #: page-kitas.php:150
-msgid "Ask About Student KITAS →"
-msgstr "咨询学生 KITAS →"
+msgid "Ask About Student KITAS &rarr;"
+msgstr "咨询学生 KITAS &rarr;"
 
 #: page-kitas.php:166
 msgid "KITAS Requirements"
@@ -5472,7 +5472,7 @@ msgid "For Working KITAS: IMTA / RPTKA approval"
 msgstr "针对工作 KITAS：IMTA / RPTKA 批准"
 
 #: page-kitas.php:203
-msgid "Forms & Applications"
+msgid "Forms &amp; Applications"
 msgstr "表格与申请"
 
 #: page-kitas.php:206
@@ -5535,7 +5535,7 @@ msgid ""
 msgstr "一旦 VITAS 获批，您即可持 VITAS 入境印尼。抵达后，KITAS 的转换流程将立即开始。"
 
 #: page-kitas.php:264
-msgid "Biometric & Immigration"
+msgid "Biometric &amp; Immigration"
 msgstr "生物特征与移民局"
 
 #: page-kitas.php:266
@@ -5654,7 +5654,7 @@ msgid ""
 msgstr "审查您的个人情况、国籍和停留目的，以确定正确的 KITAS 类别。"
 
 #: page-kitas.php:360
-msgid "Document Review & Preparation"
+msgid "Document Review &amp; Preparation"
 msgstr "文件审查与准备"
 
 #: page-kitas.php:361
@@ -5739,9 +5739,9 @@ msgstr "我可以在没有担保公司的情况下申请 KITAS 吗？"
 msgid ""
 "In most cases, a KITAS requires an Indonesian sponsor — either a company, "
 "government body, or individual (for family KITAS). An Investor KITAS "
-"requires a PT PMA company where the applicant holds shares. If you do not "
-"yet have a company, we can assist with PT PMA setup as part of the process."
-msgstr "在大多数情况下，KITAS 需要有印尼担保人——无论是公司、政府机构还是个人（针对家庭 KITAS）。投资者 KITAS 要求申请人在 PT PMA 公司中持有股份。如果您还没有公司，我们可以协助设立 PT PMA，将其作为流程的一部分。"
+"requires a PT&nbsp;PMA company where the applicant holds shares. If you do not "
+"yet have a company, we can assist with PT&nbsp;PMA setup as part of the process."
+msgstr "在大多数情况下，KITAS 需要有印尼担保人——无论是公司、政府机构还是个人（针对家庭 KITAS）。投资者 KITAS 要求申请人在 PT&nbsp;PMA 公司中持有股份。如果您还没有公司，我们可以协助设立 PT&nbsp;PMA，将其作为流程的一部分。"
 
 #: page-kitas.php:432 page-visa.php:280
 msgid "What is the difference between KITAS and KITAP?"
@@ -5819,8 +5819,8 @@ msgid "Upgrade from KITAS to a Permanent Stay Permit after 5 years."
 msgstr "5 年后将 KITAS 升级为永久居留许可。"
 
 #: page-kitas.php:508
-msgid "KITAS for foreign investors holding shares in a PT PMA company."
-msgstr "为在 PT PMA 公司持有股份的外国投资者办理的 KITAS。"
+msgid "KITAS for foreign investors holding shares in a PT&nbsp;PMA company."
+msgstr "为在 PT&nbsp;PMA 公司持有股份的外国投资者办理的 KITAS。"
 
 #: page-kitas.php:514
 msgid "Extend your stay permit before it expires — avoid overstay fines."
@@ -5852,7 +5852,7 @@ msgid "Indonesian Bar Association (PERADI)"
 msgstr "印尼律师协会 (PERADI)"
 
 #: page-lawyer.php:59
-msgid "Licensed Indonesian Lawyer & Senior Partner"
+msgid "Licensed Indonesian Lawyer &amp; Senior Partner"
 msgstr "印尼执业律师与高级合伙人"
 
 #: page-lawyer.php:62
@@ -5862,7 +5862,7 @@ msgid ""
 "international businesses navigate the Indonesian legal landscape — from visa "
 "applications to full PT PMA company setups and complex shareholder "
 "agreements."
-msgstr "Syarif 在移民法、公司法和外国投资事务上拥有丰富经验，已帮助数百名外国人和国际企业应对印尼法律格局——从签证申请到完整的 PT PMA 公司设立及复杂的股东协议。"
+msgstr "Syarif 在移民法、公司法和外国投资事务上拥有丰富经验，已帮助数百名外国人和国际企业应对印尼法律格局——从签证申请到完整的 PT&nbsp;PMA 公司设立及复杂的股东协议。"
 
 #: page-lawyer.php:66
 msgid ""
@@ -5893,7 +5893,7 @@ msgid "Experience"
 msgstr "经验"
 
 #: page-lawyer.php:84
-msgid "10+ Years in Corporate & Immigration Law"
+msgid "10+ Years in Corporate &amp; Immigration Law"
 msgstr "10 年以上的公司法和移民法经验"
 
 #: page-lawyer.php:89
@@ -5909,7 +5909,7 @@ msgid "Availability"
 msgstr "可用性"
 
 #: page-lawyer.php:99
-msgid "Online & In-Person Consultations"
+msgid "Online &amp; In-Person Consultations"
 msgstr "在线与面谈咨询"
 
 #: page-lawyer.php:117 page-legal-risk.php:371
@@ -5931,15 +5931,15 @@ msgid "Bachelor of Law (S.H.) – Indonesian University"
 msgstr "法学学士 (S.H.) – 印度尼西亚大学"
 
 #: page-lawyer.php:146
-msgid "Advocate Specialisation – Immigration & Corporate Law"
+msgid "Advocate Specialisation – Immigration &amp; Corporate Law"
 msgstr "律师专长 – 移民法与公司法"
 
 #: page-lawyer.php:147
-msgid "PERADI Advocate Training & Certification"
+msgid "PERADI Advocate Training &amp; Certification"
 msgstr "PERADI 律师培训与认证"
 
 #: page-lawyer.php:153
-msgid "Licenses & Memberships"
+msgid "Licenses &amp; Memberships"
 msgstr "执照与会员资格"
 
 #: page-lawyer.php:155
@@ -5963,11 +5963,11 @@ msgid "10+ years of legal practice in Jakarta"
 msgstr "10 年以上雅加达法律实践经验"
 
 #: page-lawyer.php:166
-msgid "100+ PT PMA company setups assisted"
-msgstr "已协助 100 多个 PT PMA 公司设立"
+msgid "100+ PT&nbsp;PMA company setups assisted"
+msgstr "已协助 100 多个 PT&nbsp;PMA 公司设立"
 
 #: page-lawyer.php:167
-msgid "200+ visa & immigration cases handled"
+msgid "200+ visa &amp; immigration cases handled"
 msgstr "已处理 200 起以上签证与移民案件"
 
 #: page-lawyer.php:168
@@ -5985,7 +5985,7 @@ msgid ""
 msgstr "在印尼对外国人和国际企业最重要领域拥有集中专长。"
 
 #: page-lawyer.php:193
-msgid "Visa & Immigration Law"
+msgid "Visa &amp; Immigration Law"
 msgstr "签证与移民法"
 
 #: page-lawyer.php:195
@@ -5995,22 +5995,22 @@ msgid ""
 msgstr "KITAS、KITAP、投资者 KITAS、签证延期，以及外国人在印尼的所有移民程序。"
 
 #: page-lawyer.php:197 page-legal-risk.php:201
-msgid "Visa Services →"
-msgstr "签证服务 →"
+msgid "Visa Services &rarr;"
+msgstr "签证服务 &rarr;"
 
 #: page-lawyer.php:202
-msgid "Corporate & Business Law"
+msgid "Corporate &amp; Business Law"
 msgstr "公司与商业法"
 
 #: page-lawyer.php:204
 msgid ""
-"PT PMA formation, corporate governance, shareholder agreements, directorship,"
+"PT&nbsp;PMA formation, corporate governance, shareholder agreements, directorship,"
 " and business licensing in Indonesia."
-msgstr "印尼的 PT PMA 成立、公司治理、股东协议、董事任职及营业执照办理。"
+msgstr "印尼的 PT&nbsp;PMA 成立、公司治理、股东协议、董事任职及营业执照办理。"
 
 #: page-lawyer.php:206
-msgid "Company Setup →"
-msgstr "公司设立 →"
+msgid "Company Setup &rarr;"
+msgstr "公司设立 &rarr;"
 
 #: page-lawyer.php:213
 msgid ""
@@ -6019,8 +6019,8 @@ msgid ""
 msgstr "就所有权法规、正面投资清单、BKPM 合规及投资风险管理为外国投资者提供建议。"
 
 #: page-lawyer.php:215
-msgid "Investment Law →"
-msgstr "投资法 →"
+msgid "Investment Law &rarr;"
+msgstr "投资法 &rarr;"
 
 #: page-lawyer.php:222
 msgid ""
@@ -6029,8 +6029,8 @@ msgid ""
 msgstr "起草及审查印尼的商业合同、合伙协议、投资者协议、谅解备忘录 (MOU) 及雇佣合同。"
 
 #: page-lawyer.php:224
-msgid "Contract Services →"
-msgstr "合同服务 →"
+msgid "Contract Services &rarr;"
+msgstr "合同服务 &rarr;"
 
 #: page-lawyer.php:240
 msgid "Yoshi Nakagawa Photo"
@@ -6077,7 +6077,7 @@ msgid "Focus"
 msgstr "专注领域"
 
 #: page-lawyer.php:273
-msgid "International Client Advisory & Business Coordination"
+msgid "International Client Advisory &amp; Business Coordination"
 msgstr "国际客户咨询与业务协调"
 
 #: page-lawyer.php:289
@@ -6246,7 +6246,7 @@ msgid "High Priority"
 msgstr "高优先级"
 
 #: page-legal-risk.php:115
-msgid "Business Structure & Ownership Risk"
+msgid "Business Structure &amp; Ownership Risk"
 msgstr "业务结构与所有权风险"
 
 #: page-legal-risk.php:117
@@ -6298,10 +6298,10 @@ msgstr "投资合规风险"
 
 #: page-legal-risk.php:141
 msgid ""
-"PT PMA companies face specific compliance obligations with BKPM, OSS, and "
+"PT&nbsp;PMA companies face specific compliance obligations with BKPM, OSS, and "
 "the Ministry of Investment. Non-compliance can result in fines, licence "
 "revocation, and jeopardise your visa status."
-msgstr "PT PMA 公司面临 BKPM、OSS 及投资部的特定合规义务。不合规可能导致罚款、执照被吊销，并危及您的签证状态。"
+msgstr "PT&nbsp;PMA 公司面临 BKPM、OSS 及投资部的特定合规义务。不合规可能导致罚款、执照被吊销，并危及您的签证状态。"
 
 #: page-legal-risk.php:145
 msgid "LKPM quarterly and annual report compliance status"
@@ -6329,16 +6329,16 @@ msgstr "待处理的 BKPM 通知或审批要求"
 
 #: page-legal-risk.php:153
 msgid ""
-"<strong>⚠️ Common Finding:</strong> Many PT PMA companies have missed LKPM "
+"<strong>⚠️ Common Finding:</strong> Many PT&nbsp;PMA companies have missed LKPM "
 "quarterly reports — often without the foreign owner knowing."
-msgstr "<strong>⚠️ 常见发现：</strong> 许多 PT PMA 公司错过了 LKPM 季度报告——通常是在外籍所有者不知情的情况下。"
+msgstr "<strong>⚠️ 常见发现：</strong> 许多 PT&nbsp;PMA 公司错过了 LKPM 季度报告——通常是在外籍所有者不知情的情况下。"
 
 #: page-legal-risk.php:161 page-legal-risk.php:209 page-legal-risk.php:233
 msgid "Important"
 msgstr "重要"
 
 #: page-legal-risk.php:163
-msgid "Contract & Agreement Risk"
+msgid "Contract &amp; Agreement Risk"
 msgstr "合同与协议风险"
 
 #: page-legal-risk.php:165
@@ -6383,7 +6383,7 @@ msgid "Time-Sensitive"
 msgstr "时间敏感"
 
 #: page-legal-risk.php:187
-msgid "Visa & Residency Risk"
+msgid "Visa &amp; Residency Risk"
 msgstr "签证与居留风险"
 
 #: page-legal-risk.php:189
@@ -6406,8 +6406,8 @@ msgid "Multiple Re-Entry Permit (MERP) status"
 msgstr "多次往返许可 (MERP) 状态"
 
 #: page-legal-risk.php:196
-msgid "Investor KITAS alignment with PT PMA shareholder registration"
-msgstr "投资者 KITAS 与 PT PMA 股东注册的一致性"
+msgid "Investor KITAS alignment with PT&nbsp;PMA shareholder registration"
+msgstr "投资者 KITAS 与 PT&nbsp;PMA 股东注册的一致性"
 
 #: page-legal-risk.php:197
 msgid "Overstay risk and current exposure"
@@ -6418,7 +6418,7 @@ msgid "Any pending immigration issues or violations"
 msgstr "任何待处理的移民问题或违规行为"
 
 #: page-legal-risk.php:211
-msgid "Business Operations & Licence Risk"
+msgid "Business Operations &amp; Licence Risk"
 msgstr "业务运营及执照风险"
 
 #: page-legal-risk.php:213
@@ -6453,11 +6453,11 @@ msgid "Annual company GMS (RUPS) compliance"
 msgstr "年度公司股东大会 (RUPS) 合规性"
 
 #: page-legal-risk.php:225 page-pt-pma.php:553
-msgid "Business Legal Support →"
-msgstr "商业法律支持 →"
+msgid "Business Legal Support &rarr;"
+msgstr "商业法律支持 &rarr;"
 
 #: page-legal-risk.php:235
-msgid "Property & Asset Risk"
+msgid "Property &amp; Asset Risk"
 msgstr "财产与资产风险"
 
 #: page-legal-risk.php:237
@@ -6484,8 +6484,8 @@ msgid "Commercial lease agreement terms and protections"
 msgstr "商业租赁协议条款及保护"
 
 #: page-legal-risk.php:245
-msgid "Asset ownership through PT PMA structure"
-msgstr "通过 PT PMA 结构的资产所有权"
+msgid "Asset ownership through PT&nbsp;PMA structure"
+msgstr "通过 PT&nbsp;PMA 结构的资产所有权"
 
 #: page-legal-risk.php:246
 msgid "Property dispute risk and due diligence"
@@ -6507,11 +6507,11 @@ msgstr "代持股东安排"
 
 #: page-legal-risk.php:279
 msgid ""
-"Using an Indonesian national to hold shares \"on your behalf\" in a PT or PT "
+"Using an Indonesian national to hold shares \"on your behalf\" in a PT or PT&nbsp;"
 "PMA is <strong>illegal under Indonesian law</strong>. The nominee is legally "
 "the real owner of those shares. They can sell them, transfer them, or use "
 "them to vote you out of your own company — and you have no legal remedy."
-msgstr "利用印尼国民在 PT 或 PT PMA 中“代表您”持有股份<strong>在印尼法律下是非法的</strong>。代持人在法律上是这些股份的真正所有者。他们可以出售、转让这些股份，或利用这些股份将您踢出您自己的公司——而您将无法获得任何法律补救。"
+msgstr "利用印尼国民在 PT 或 PT&nbsp;PMA 中“代表您”持有股份<strong>在印尼法律下是非法的</strong>。代持人在法律上是这些股份的真正所有者。他们可以出售、转让这些股份，或利用这些股份将您踢出您自己的公司——而您将无法获得任何法律补救。"
 
 #: page-legal-risk.php:282
 msgid ""
@@ -6581,10 +6581,10 @@ msgstr "过期的 KITAS / 违反移民法规"
 msgid ""
 "Foreign nationals operating in Indonesia on an expired visa or KITAS face "
 "daily fines, possible detention, deportation, and a re-entry ban. In "
-"addition, a foreign director of a PT PMA operating without a valid KITAS is "
+"addition, a foreign director of a PT&nbsp;PMA operating without a valid KITAS is "
 "in violation of Indonesian immigration law — which may also expose the "
 "company to penalties."
-msgstr "持过期签证或 KITAS 在印尼运营的外国人面临每日罚款、可能的拘留、驱逐出境和禁止再次入境。此外，PT PMA 的外籍董事在没有有效 KITAS 的情况下运营，违反了印尼移民法——这也可能使公司面临处罚。"
+msgstr "持过期签证或 KITAS 在印尼运营的外国人面临每日罚款、可能的拘留、驱逐出境和禁止再次入境。此外，PT&nbsp;PMA 的外籍董事在没有有效 KITAS 的情况下运营，违反了印尼移民法——这也可能使公司面临处罚。"
 
 #: page-legal-risk.php:330
 msgid "Time-Critical"
@@ -6595,18 +6595,18 @@ msgid "Risk of Deportation"
 msgstr "被驱逐出境的风险"
 
 #: page-legal-risk.php:339
-msgid "LKPM Non-Compliance & Capital Injection Failure"
+msgid "LKPM Non-Compliance &amp; Capital Injection Failure"
 msgstr "LKPM 不合规及注资失败"
 
 #: page-legal-risk.php:341
 msgid ""
-"Many foreign investors set up a PT PMA and then neglect the quarterly LKPM "
+"Many foreign investors set up a PT&nbsp;PMA and then neglect the quarterly LKPM "
 "investment activity reporting and the capital injection requirements. Over "
 "time, accumulated non-compliance results in administrative warnings, "
 "investment registration suspension, and — in severe cases — cancellation of "
 "the company's investment registration, affecting all linked licences and "
 "permits."
-msgstr "许多外国投资者设立了 PT PMA，然后忽视了季度 LKPM 投资活动报告和注资要求。随着时间的推移，累积的不合规行为会导致行政警告、投资注册暂停，并在严重情况下——取消公司的投资注册，影响所有相关执照和许可。"
+msgstr "许多外国投资者设立了 PT&nbsp;PMA，然后忽视了季度 LKPM 投资活动报告和注资要求。随着时间的推移，累积的不合规行为会导致行政警告、投资注册暂停，并在严重情况下——取消公司的投资注册，影响所有相关执照和许可。"
 
 #: page-legal-risk.php:362
 msgid "How Our Legal Risk Consultation Works"
@@ -6644,7 +6644,7 @@ msgid ""
 msgstr "我们的执业律师会对您的文件进行结构化审查，识别印尼法律下的法律漏洞、合规缺陷和亟待关注的领域。"
 
 #: page-legal-risk.php:395
-msgid "Risk Report & Action Plan"
+msgid "Risk Report &amp; Action Plan"
 msgstr "风险报告及行动计划"
 
 #: page-legal-risk.php:397
@@ -6688,9 +6688,9 @@ msgstr "在以下情况下，法律风险咨询尤为重要。"
 
 #: page-legal-risk.php:438
 msgid ""
-"You own or co-own a PT PMA in Indonesia and want to verify your legal "
+"You own or co-own a PT&nbsp;PMA in Indonesia and want to verify your legal "
 "protection"
-msgstr "您在印尼拥有或共同拥有一家 PT PMA，并希望验证您的法律保护"
+msgstr "您在印尼拥有或共同拥有一家 PT&nbsp;PMA，并希望验证您的法律保护"
 
 #: page-legal-risk.php:443
 msgid "You are considering investing in an existing Indonesian company"
@@ -6734,8 +6734,8 @@ msgstr "修复脆弱的合同和协议——股东协议、商业合同、谅解
 #: page-legal-risk.php:499
 msgid ""
 "Ongoing legal advisory, compliance monitoring, and corporate governance for "
-"your PT PMA."
-msgstr "为您的 PT PMA 提供持续的法律咨询、合规监控及公司治理。"
+"your PT&nbsp;PMA."
+msgstr "为您的 PT&nbsp;PMA 提供持续的法律咨询、合规监控及公司治理。"
 
 #: page-legal-risk.php:505
 msgid ""
@@ -6776,7 +6776,7 @@ msgid ""
 "PARTNERS</strong> (\"we\", \"our\", \"the office\") collects, uses, stores, "
 "and protects personal information provided by visitors to our website at "
 "<strong>law.fts.biz.id</strong> and by clients who engage our legal services."
-msgstr "本隐私政策解释了 <strong>律师事务所 · SYARIF & PARTNERS</strong>（“我们”、“我们的”、“本所”）如何收集、使用、存储和保护我们网站 <strong>law.fts.biz.id</strong> 的访问者以及聘请我们法律服务的客户提供的个人信息。"
+msgstr "本隐私政策解释了 <strong>律师事务所 · SYARIF &amp; PARTNERS</strong>（“我们”、“我们的”、“本所”）如何收集、使用、存储和保护我们网站 <strong>law.fts.biz.id</strong> 的访问者以及聘请我们法律服务的客户提供的个人信息。"
 
 #: page-privacy-policy.php:47
 msgid ""
@@ -6805,7 +6805,7 @@ msgid ""
 msgstr "我们收集您通过我们的网站表单、电子邮件通信、WhatsApp 消息和面谈咨询自愿提供给我们的个人信息。这些信息可能包括："
 
 #: page-privacy-policy.php:62
-msgid "2.1 Contact & Inquiry Information"
+msgid "2.1 Contact &amp; Inquiry Information"
 msgstr "2.1 联系与咨询信息"
 
 #: page-privacy-policy.php:64 page-privacy-policy.php:75
@@ -7050,7 +7050,7 @@ msgid ""
 msgstr "<strong>🔒 重要提示：</strong> 在法律代理背景下分享的信息受到下文第 5 节中所述的律师-客户特权保护，并享有最高级别的专业保密处理。"
 
 #: page-privacy-policy.php:207
-msgid "5. Client Confidentiality & Attorney-Client Privilege"
+msgid "5. Client Confidentiality &amp; Attorney-Client Privilege"
 msgstr "5. 客户保密与律师-客户特权"
 
 #: page-privacy-policy.php:212
@@ -7406,8 +7406,8 @@ msgid "Office Name"
 msgstr "办公室名称"
 
 #: page-privacy-policy.php:435
-msgid "LAW OFFICE · SYARIF & PARTNERS"
-msgstr "律师事务所 · SYARIF & PARTNERS"
+msgid "LAW OFFICE · SYARIF &amp; PARTNERS"
+msgstr "律师事务所 · SYARIF &amp; PARTNERS"
 
 #: page-privacy-policy.php:450
 msgid "Email (Privacy Requests)"
@@ -7507,60 +7507,60 @@ msgid "Company Setup Indonesia"
 msgstr "印尼公司设立"
 
 #: page-pt-pma.php:19
-msgid "PT PMA – Foreign Investment Company Setup"
-msgstr "PT PMA – 外商投资公司设立"
+msgid "PT&nbsp;PMA – Foreign Investment Company Setup"
+msgstr "PT&nbsp;PMA – 外商投资公司设立"
 
 #: page-pt-pma.php:21
 msgid ""
-"Complete legal support for setting up a PT PMA (Perseroan Terbatas Penanaman "
+"Complete legal support for setting up a PT&nbsp;PMA (Perseroan Terbatas Penanaman "
 "Modal Asing) in Indonesia — from deed of establishment to OSS licensing, "
 "handled by a licensed lawyer."
-msgstr "在印尼设立 PT PMA (外商投资有限责任公司) 的完整法律支持——从设立契约到 OSS 许可，由执业律师处理。"
+msgstr "在印尼设立 PT&nbsp;PMA (外商投资有限责任公司) 的完整法律支持——从设立契约到 OSS 许可，由执业律师处理。"
 
 #: page-pt-pma.php:26
-msgid "Book PT PMA Consultation"
-msgstr "预约 PT PMA 咨询"
+msgid "Book PT&nbsp;PMA Consultation"
+msgstr "预约 PT&nbsp;PMA 咨询"
 
 #: page-pt-pma.php:45
-msgid "What Is a PT PMA?"
-msgstr "什么是 PT PMA？"
+msgid "What Is a PT&nbsp;PMA?"
+msgstr "什么是 PT&nbsp;PMA？"
 
 #: page-pt-pma.php:47
 msgid ""
-"A <strong>PT PMA</strong> (Perseroan Terbatas Penanaman Modal Asing) is "
+"A <strong>PT&nbsp;PMA</strong> (Perseroan Terbatas Penanaman Modal Asing) is "
 "Indonesia's official legal vehicle for <strong>foreign investment "
 "companies</strong>. It is a limited liability company (PT) that is partially "
 "or fully owned by foreign nationals or foreign legal entities, registered "
 "and regulated under Indonesian Investment Law (Law No. 25 of 2007) and the "
 "Company Law (Law No. 40 of 2007)."
-msgstr "<strong>PT PMA</strong> (Perseroan Terbatas Penanaman Modal Asing) 是印尼官方的 <strong>外商投资公司</strong> 法律载体。它是一家部分或完全由外国人或外国法律实体拥有的有限责任公司 (PT)，根据印尼投资法 (2007 年第 25 号法) 和公司法 (2007 年第 40 号法) 注册及监管。"
+msgstr "<strong>PT&nbsp;PMA</strong> (Perseroan Terbatas Penanaman Modal Asing) 是印尼官方的 <strong>外商投资公司</strong> 法律载体。它是一家部分或完全由外国人或外国法律实体拥有的有限责任公司 (PT)，根据印尼投资法 (2007 年第 25 号法) 和公司法 (2007 年第 40 号法) 注册及监管。"
 
 #: page-pt-pma.php:50
 msgid ""
-"A PT PMA gives foreign investors the ability to legally own, operate, and "
+"A PT&nbsp;PMA gives foreign investors the ability to legally own, operate, and "
 "earn revenue from a business in Indonesia. It can enter into commercial "
 "contracts, hire employees, hold assets, open bank accounts, and apply for "
 "business licences — all under the protection of Indonesian law."
-msgstr "PT PMA 使外国投资者能够在印尼合法拥有、运营业务并赚取收入。它可以签订商业合同、雇佣员工、持有资产、开立银行账户并申请营业执照——这一切都在印尼法律保护之下。"
+msgstr "PT&nbsp;PMA 使外国投资者能够在印尼合法拥有、运营业务并赚取收入。它可以签订商业合同、雇佣员工、持有资产、开立银行账户并申请营业执照——这一切都在印尼法律保护之下。"
 
 #: page-pt-pma.php:53
 msgid ""
 "Unlike using a local Indonesian nominee shareholder (which is illegal and "
-"risky), a properly structured PT PMA provides genuine, legally-protected "
+"risky), a properly structured PT&nbsp;PMA provides genuine, legally-protected "
 "ownership rights for the foreign investor."
-msgstr "与使用印尼当地代持股东 (这既非法又危险) 不同，结构合理的 PT PMA 为外国投资者提供了真正的、受法律保护的所有权。"
+msgstr "与使用印尼当地代持股东 (这既非法又危险) 不同，结构合理的 PT&nbsp;PMA 为外国投资者提供了真正的、受法律保护的所有权。"
 
 #: page-pt-pma.php:57
 msgid ""
-"<strong>🛡 Legal Protection:</strong> A correctly structured PT PMA with "
+"<strong>🛡 Legal Protection:</strong> A correctly structured PT&nbsp;PMA with "
 "properly drafted shareholder agreements, director terms, and corporate "
 "governance documents gives foreign investors genuine legal ownership — not "
 "dependent on the goodwill of any Indonesian party."
-msgstr "<strong>🛡 法律保护：</strong> 具有妥善起草的股东协议、董事条款及公司治理文件，并结构正确的 PT PMA，为外国投资者赋予了真正的合法所有权——不依赖于任何印尼方的善意。"
+msgstr "<strong>🛡 法律保护：</strong> 具有妥善起草的股东协议、董事条款及公司治理文件，并结构正确的 PT&nbsp;PMA，为外国投资者赋予了真正的合法所有权——不依赖于任何印尼方的善意。"
 
 #: page-pt-pma.php:62
-msgid "PT PMA Key Facts"
-msgstr "PT PMA 关键事实"
+msgid "PT&nbsp;PMA Key Facts"
+msgstr "PT&nbsp;PMA 关键事实"
 
 #: page-pt-pma.php:65
 msgid "Entity Type"
@@ -7611,15 +7611,15 @@ msgid "Eligible (for foreign shareholders)"
 msgstr "符合资格 (适用于外籍股东)"
 
 #: page-pt-pma.php:117
-msgid "PT PMA Investment Requirements"
-msgstr "PT PMA 投资要求"
+msgid "PT&nbsp;PMA Investment Requirements"
+msgstr "PT&nbsp;PMA 投资要求"
 
 #: page-pt-pma.php:119
 msgid ""
-"The Indonesian government sets minimum investment thresholds for PT PMA "
+"The Indonesian government sets minimum investment thresholds for PT&nbsp;PMA "
 "companies. These requirements apply across most sectors and must be met "
 "during the registration process."
-msgstr "印尼政府为 PT PMA 公司设定了最低投资门槛。这些要求适用于大多数领域，并在注册过程中必须达到。"
+msgstr "印尼政府为 PT&nbsp;PMA 公司设定了最低投资门槛。这些要求适用于大多数领域，并在注册过程中必须达到。"
 
 #: page-pt-pma.php:126
 msgid "Capital Requirements"
@@ -7738,8 +7738,8 @@ msgid ""
 msgstr "<strong>📌 关于资本的重要说明：</strong> 100 亿印尼盾的投资计划数字指的是向 BKPM/OSS 注册的 <em>预计总投资</em>，而非第一天就必须存入的金额。然而，25 亿印尼盾的实缴资本必须被真实注入并出具凭证。我们的律师会就如何针对您具体业务情况正确构建此结构提供建议。"
 
 #: page-pt-pma.php:196
-msgid "PT PMA Setup Process – Step by Step"
-msgstr "PT PMA 设立流程 – 分步指南"
+msgid "PT&nbsp;PMA Setup Process – Step by Step"
+msgstr "PT&nbsp;PMA 设立流程 – 分步指南"
 
 #: page-pt-pma.php:198
 msgid ""
@@ -7748,7 +7748,7 @@ msgid ""
 msgstr "我们的律师在所有政府机构间管理整个流程——您可专注业务，而法律和监管工作由我们负责。"
 
 #: page-pt-pma.php:206
-msgid "Legal Consultation & Structure Planning"
+msgid "Legal Consultation &amp; Structure Planning"
 msgstr "法律咨询与结构规划"
 
 #: page-pt-pma.php:208
@@ -7788,12 +7788,12 @@ msgstr "公司章程起草"
 
 #: page-pt-pma.php:236
 msgid ""
-"We draft the Articles of Association (Anggaran Dasar) of the PT PMA, "
+"We draft the Articles of Association (Anggaran Dasar) of the PT&nbsp;PMA, "
 "covering company name, registered address, business activities, share "
 "capital structure, shareholder details, director and commissioner "
 "appointments, and key governance provisions. This is the foundational legal "
 "document of your company."
-msgstr "我们起草 PT PMA 的公司章程 (Anggaran Dasar)，涵盖公司名称、注册地址、商业活动、股本结构、股东详情、董事及监事任命以及关键治理规定。这是您公司基础的法律文件。"
+msgstr "我们起草 PT&nbsp;PMA 的公司章程 (Anggaran Dasar)，涵盖公司名称、注册地址、商业活动、股本结构、股东详情、董事及监事任命以及关键治理规定。这是您公司基础的法律文件。"
 
 #: page-pt-pma.php:239
 msgid "2–4 days"
@@ -7832,9 +7832,9 @@ msgstr "司法部批准 (SK Kemenkumham)"
 msgid ""
 "The notary submits the deed to the Ministry of Law and Human Rights for "
 "official ratification as a legal entity (Badan Hukum). This step formally "
-"creates the PT PMA as a legal entity in Indonesia. The SK (Decision Letter) "
+"creates the PT&nbsp;PMA as a legal entity in Indonesia. The SK (Decision Letter) "
 "from Kemenkumham is issued once approved."
-msgstr "公证人将契约提交给司法人权部，作为法律实体 (Badan Hukum) 进行官方批准。这一步在印尼正式将 PT PMA 确立为一个法律实体。一旦获批，即签发来自 Kemenkumham 的 SK (决定书)。"
+msgstr "公证人将契约提交给司法人权部，作为法律实体 (Badan Hukum) 进行官方批准。这一步在印尼正式将 PT&nbsp;PMA 确立为一个法律实体。一旦获批，即签发来自 Kemenkumham 的 SK (决定书)。"
 
 #: page-pt-pma.php:267
 msgid "5–10 business days"
@@ -7845,23 +7845,23 @@ msgid "Kemenkumham (Ministry of Law)"
 msgstr "Kemenkumham (司法部)"
 
 #: page-pt-pma.php:276
-msgid "OSS Registration & NIB Issuance"
+msgid "OSS Registration &amp; NIB Issuance"
 msgstr "OSS 注册与 NIB 发放"
 
 #: page-pt-pma.php:278
 msgid ""
-"We register the PT PMA through the Online Single Submission (OSS) system to "
+"We register the PT&nbsp;PMA through the Online Single Submission (OSS) system to "
 "obtain the NIB (Nomor Induk Berusaha — Business Identity Number). The NIB "
 "serves as the company's primary business registration number and is required "
 "for all subsequent licences and government reporting."
-msgstr "我们通过在线单次提交 (OSS) 系统注册 PT PMA，以获得 NIB (Nomor Induk Berusaha — 商业身份识别号码)。NIB 是公司主要的商业注册号码，也是后续所有执照及政府报告所必需的。"
+msgstr "我们通过在线单次提交 (OSS) 系统注册 PT&nbsp;PMA，以获得 NIB (Nomor Induk Berusaha — 商业身份识别号码)。NIB 是公司主要的商业注册号码，也是后续所有执照及政府报告所必需的。"
 
 #: page-pt-pma.php:282
 msgid "OSS System (BKPM)"
 msgstr "OSS 系统 (BKPM)"
 
 #: page-pt-pma.php:290
-msgid "Business Licence & Sector Permits"
+msgid "Business Licence &amp; Sector Permits"
 msgstr "营业执照与行业许可"
 
 #: page-pt-pma.php:292
@@ -7912,7 +7912,7 @@ msgid "Indonesian Commercial Bank"
 msgstr "印尼商业银行"
 
 #: page-pt-pma.php:332
-msgid "Capital Injection & BKPM Reporting"
+msgid "Capital Injection &amp; BKPM Reporting"
 msgstr "注资及 BKPM 报告"
 
 #: page-pt-pma.php:334
@@ -7933,12 +7933,12 @@ msgstr "投资者 KITAS 申请 (可选)"
 
 #: page-pt-pma.php:348
 msgid ""
-"Once the PT PMA is fully registered and the foreign shareholder's position "
+"Once the PT&nbsp;PMA is fully registered and the foreign shareholder's position "
 "is confirmed in OSS, we can proceed with the Investor KITAS application — "
 "allowing the foreign investor to legally reside in Indonesia as the company "
 "shareholder. We manage both processes simultaneously to reduce total setup "
 "time."
-msgstr "一旦 PT PMA 完整注册并在 OSS 中确认了外籍股东的身份，我们即可继续进行投资者 KITAS 的申请——这允许外国投资者以公司股东身份在印尼合法居留。我们可同时管理两个流程，以减少总的设立时间。"
+msgstr "一旦 PT&nbsp;PMA 完整注册并在 OSS 中确认了外籍股东的身份，我们即可继续进行投资者 KITAS 的申请——这允许外国投资者以公司股东身份在印尼合法居留。我们可同时管理两个流程，以减少总的设立时间。"
 
 #: page-pt-pma.php:351
 msgid "3–6 weeks (concurrent with steps 6–10)"
@@ -7949,14 +7949,14 @@ msgid "Indonesian Immigration Office"
 msgstr "印尼移民局"
 
 #: page-pt-pma.php:374
-msgid "PT PMA Setup Timeline"
-msgstr "PT PMA 设立时间表"
+msgid "PT&nbsp;PMA Setup Timeline"
+msgstr "PT&nbsp;PMA 设立时间表"
 
 #: page-pt-pma.php:376
 msgid ""
-"Estimated total duration from initial consultation to fully operational PT "
+"Estimated total duration from initial consultation to fully operational PT&nbsp;"
 "PMA."
-msgstr "从初步咨询到 PT PMA 全面运作的预计总时长。"
+msgstr "从初步咨询到 PT&nbsp;PMA 全面运作的预计总时长。"
 
 #: page-pt-pma.php:383
 msgid "Week 1–2"
@@ -8000,11 +8000,11 @@ msgstr "完成所有执照、设定 LKPM 报告、签署股东协议，并提交
 
 #: page-pt-pma.php:416
 msgid ""
-"<strong>⏱ Total Estimated Setup Time:</strong> 4–8 weeks for full PT PMA "
+"<strong>⏱ Total Estimated Setup Time:</strong> 4–8 weeks for full PT&nbsp;PMA "
 "setup from initial consultation to operational status. Timeline varies "
 "depending on sector, completeness of documents, and government processing "
 "times at each agency."
-msgstr "<strong>⏱ 预计设立总时长：</strong> 从初步咨询到全面运营，PT PMA 的完整设立需 4–8 周。时间长短取决于领域、文件完整性及各政府机构的处理时间。"
+msgstr "<strong>⏱ 预计设立总时长：</strong> 从初步咨询到全面运营，PT&nbsp;PMA 的完整设立需 4–8 周。时间长短取决于领域、文件完整性及各政府机构的处理时间。"
 
 #: page-pt-pma.php:418
 msgid ""
@@ -8014,8 +8014,8 @@ msgid ""
 msgstr "<strong>⚡ 联合服务：</strong> 投资者 KITAS 申请可与公司注册的步骤 6–10 并行办理，从而为两者皆需的外国投资者减少了总时长。"
 
 #: page-pt-pma.php:431
-msgid "What Our PT PMA Legal Support Covers"
-msgstr "我们 PT PMA 法律支持的覆盖范围"
+msgid "What Our PT&nbsp;PMA Legal Support Covers"
+msgstr "我们 PT&nbsp;PMA 法律支持的覆盖范围"
 
 #: page-pt-pma.php:433
 msgid ""
@@ -8044,7 +8044,7 @@ msgid ""
 msgstr "为您商业活动、所有权结构及投资者保护需求量身定制的完整公司章程起草。"
 
 #: page-pt-pma.php:452
-msgid "Notarial & Kemenkumham"
+msgid "Notarial &amp; Kemenkumham"
 msgstr "公证与 Kemenkumham (司法人权部)"
 
 #: page-pt-pma.php:453
@@ -8056,11 +8056,11 @@ msgstr "签署设立公证契约及协调司法部批准。我们准备所有公
 #: page-pt-pma.php:459
 msgid ""
 "Full OSS system registration, NIB issuance, and BKPM foreign investment "
-"reporting setup for the PT PMA."
-msgstr "为 PT PMA 在 OSS 系统内进行完整注册、发放 NIB 并设定 BKPM 的外商投资报告。"
+"reporting setup for the PT&nbsp;PMA."
+msgstr "为 PT&nbsp;PMA 在 OSS 系统内进行完整注册、发放 NIB 并设定 BKPM 的外商投资报告。"
 
 #: page-pt-pma.php:464
-msgid "Tax & NPWP"
+msgid "Tax &amp; NPWP"
 msgstr "税务与 NPWP"
 
 #: page-pt-pma.php:465
@@ -8091,13 +8091,13 @@ msgstr "投资者 KITAS (可选)"
 
 #: page-pt-pma.php:483
 msgid ""
-"Combined application for Investor KITAS alongside the PT PMA registration — "
+"Combined application for Investor KITAS alongside the PT&nbsp;PMA registration — "
 "for foreign shareholders who wish to reside in Indonesia."
-msgstr "与 PT PMA 注册一并申请投资者 KITAS —— 面向希望在印尼居住的外籍股东。"
+msgstr "与 PT&nbsp;PMA 注册一并申请投资者 KITAS —— 面向希望在印尼居住的外籍股东。"
 
 #: page-pt-pma.php:498
-msgid "Common Legal Mistakes in PT PMA Setup"
-msgstr "PT PMA 设立中的常见法律错误"
+msgid "Common Legal Mistakes in PT&nbsp;PMA Setup"
+msgstr "PT&nbsp;PMA 设立中的常见法律错误"
 
 #: page-pt-pma.php:500
 msgid ""
@@ -8118,8 +8118,8 @@ msgid ""
 msgstr "以外国印尼国民的名义放置股份以规避外资所有权限制<strong>在印尼法律下是非法的</strong>。代持人可以合法掌控您的公司。若此情况发生，将没有法律保护。"
 
 #: page-pt-pma.php:514
-msgid "Read: Legal Risks for Foreign Investors →"
-msgstr "阅读：外国投资者的法律风险 →"
+msgid "Read: Legal Risks for Foreign Investors &rarr;"
+msgstr "阅读：外国投资者的法律风险 &rarr;"
 
 #: page-pt-pma.php:520
 msgid "Wrong KBLI Code"
@@ -8133,8 +8133,8 @@ msgid ""
 msgstr "注册错误的商业活动代码 (KBLI) 会限制您公司的合法业务、带来牌照问题，并可能在关联至该公司的税务报告或签证申请中引起问题。"
 
 #: page-pt-pma.php:527
-msgid "Get a Consultation →"
-msgstr "获得咨询 →"
+msgid "Get a Consultation &rarr;"
+msgstr "获得咨询 &rarr;"
 
 #: page-pt-pma.php:535
 msgid ""
@@ -8144,8 +8144,8 @@ msgid ""
 msgstr "许多外国投资者跳过了股东协议，仅依赖于公司章程。没有股东协议，您罢免董事、批准决策或退出公司的权利可能得不到保护。"
 
 #: page-pt-pma.php:540
-msgid "Contract Drafting Services →"
-msgstr "合同起草服务 →"
+msgid "Contract Drafting Services &rarr;"
+msgstr "合同起草服务 &rarr;"
 
 #: page-pt-pma.php:546
 msgid "Skipping LKPM Reporting"
@@ -8153,10 +8153,10 @@ msgstr "跳过 LKPM 报告"
 
 #: page-pt-pma.php:548
 msgid ""
-"PT PMA companies must file quarterly and annual LKPM (Investment Activity "
+"PT&nbsp;PMA companies must file quarterly and annual LKPM (Investment Activity "
 "Reports) with BKPM/OSS. Failure to comply results in fines and may "
 "jeopardise the company's legal standing and Investor KITAS renewal."
-msgstr "PT PMA 公司必须向 BKPM/OSS 提交季度及年度的 LKPM (投资活动报告)。未能遵守会导致罚款，并可能危及公司的法律地位和投资者 KITAS 续期。"
+msgstr "PT&nbsp;PMA 公司必须向 BKPM/OSS 提交季度及年度的 LKPM (投资活动报告)。未能遵守会导致罚款，并可能危及公司的法律地位和投资者 KITAS 续期。"
 
 #: page-pt-pma.php:559
 msgid "Insufficient Paid-Up Capital"
@@ -8175,15 +8175,15 @@ msgstr "没有 KITAS 的外籍董事"
 
 #: page-pt-pma.php:574
 msgid ""
-"A foreign national acting as a director of a PT PMA who resides in Indonesia "
+"A foreign national acting as a director of a PT&nbsp;PMA who resides in Indonesia "
 "must have a valid Investor KITAS. Operating without this permit is an "
 "immigration violation that can result in deportation and company penalties."
-msgstr "作为居住在印尼的 PT PMA 董事的外国人必须持有有效的投资者 KITAS。没有此许可的运营属于违反移民法规，可导致驱逐出境并对公司进行处罚。"
+msgstr "作为居住在印尼的 PT&nbsp;PMA 董事的外国人必须持有有效的投资者 KITAS。没有此许可的运营属于违反移民法规，可导致驱逐出境并对公司进行处罚。"
 
 #: page-pt-pma.php:604
 msgid ""
-"Stay permit for foreign shareholders. Apply simultaneously with PT PMA setup."
-msgstr "为外籍股东提供居留许可。与 PT PMA 的设立同时申请。"
+"Stay permit for foreign shareholders. Apply simultaneously with PT&nbsp;PMA setup."
+msgstr "为外籍股东提供居留许可。与 PT&nbsp;PMA 的设立同时申请。"
 
 #: page-pt-pma.php:612
 msgid ""
@@ -8198,37 +8198,37 @@ msgstr "股东协议起草"
 #: page-pt-pma.php:620
 msgid ""
 "Protect your ownership rights with a properly drafted shareholder agreement "
-"for your PT PMA."
-msgstr "用为您的 PT PMA 妥善起草的股东协议保护您的所有权。"
+"for your PT&nbsp;PMA."
+msgstr "用为您的 PT&nbsp;PMA 妥善起草的股东协议保护您的所有权。"
 
 #: page-pt-pma.php:628
 msgid ""
-"Identify risks in your PT PMA structure before they become costly legal "
+"Identify risks in your PT&nbsp;PMA structure before they become costly legal "
 "disputes."
-msgstr "在您 PT PMA 结构中的风险成为代价高昂的法律纠纷前予以识别。"
+msgstr "在您 PT&nbsp;PMA 结构中的风险成为代价高昂的法律纠纷前予以识别。"
 
 #: page-pt-pma.php:636
 msgid ""
-"Ongoing legal advisory, LKPM reporting, compliance monitoring for your PT "
+"Ongoing legal advisory, LKPM reporting, compliance monitoring for your PT&nbsp;"
 "PMA."
-msgstr "为您的 PT PMA 提供持续法律咨询、LKPM 报告及合规监控。"
+msgstr "为您的 PT&nbsp;PMA 提供持续法律咨询、LKPM 报告及合规监控。"
 
 #: page-pt-pma.php:644
 msgid ""
-"Download our free guide on PT PMA setup, foreign ownership rules, and "
+"Download our free guide on PT&nbsp;PMA setup, foreign ownership rules, and "
 "investor risks."
-msgstr "下载我们关于 PT PMA 设立、外资所有权规则及投资者风险的免费指南。"
+msgstr "下载我们关于 PT&nbsp;PMA 设立、外资所有权规则及投资者风险的免费指南。"
 
 #: page-pt-pma.php:657
-msgid "Ready to Set Up Your PT PMA in Indonesia?"
-msgstr "准备好在印尼设立您的 PT PMA 了吗？"
+msgid "Ready to Set Up Your PT&nbsp;PMA in Indonesia?"
+msgstr "准备好在印尼设立您的 PT&nbsp;PMA 了吗？"
 
 #: page-pt-pma.php:658
 msgid ""
 "Book a consultation with our licensed lawyer to review your business plan, "
 "confirm your ownership structure, and get a complete step-by-step roadmap "
-"for your PT PMA registration in Indonesia."
-msgstr "与我们的执业律师预约咨询，审查您的商业计划，确认您的所有权结构，并获得您在印尼进行 PT PMA 注册的完整分步路线图。"
+"for your PT&nbsp;PMA registration in Indonesia."
+msgstr "与我们的执业律师预约咨询，审查您的商业计划，确认您的所有权结构，并获得您在印尼进行 PT&nbsp;PMA 注册的完整分步路线图。"
 
 #: page-services.php:20
 msgid "What We Do"
@@ -8280,7 +8280,7 @@ msgid "All matters handled with full legal professional confidentiality."
 msgstr "处理所有事务均保持完全的法律专业保密性。"
 
 #: page-services.php:85
-msgid "Visa & Immigration Legal Services"
+msgid "Visa &amp; Immigration Legal Services"
 msgstr "签证与移民法律服务"
 
 #: page-services.php:87
@@ -8297,7 +8297,7 @@ msgid ""
 msgstr "为投资者 KITAS、工作 KITAS 及配偶 KITAS 申请提供法律支持。包括文件审查、提交支持和担保人协调。"
 
 #: page-services.php:98
-msgid "Document preparation & review"
+msgid "Document preparation &amp; review"
 msgstr "文件准备及审查"
 
 #: page-services.php:99
@@ -8309,7 +8309,7 @@ msgid "Sponsor company coordination"
 msgstr "担保公司协调"
 
 #: page-services.php:101
-msgid "Follow-up & tracking"
+msgid "Follow-up &amp; tracking"
 msgstr "后续跟进与追踪"
 
 #: page-services.php:103
@@ -8344,24 +8344,24 @@ msgstr "KITAP 详情"
 
 #: page-services.php:122
 msgid ""
-"KITAS for foreign business owners who hold shares in a PT PMA. We manage the "
+"KITAS for foreign business owners who hold shares in a PT&nbsp;PMA. We manage the "
 "investor KITAS process alongside company registration."
-msgstr "为在 PT PMA 中持有股份的外国企业主的 KITAS。我们在公司注册的同时管理投资者 KITAS 的流程。"
+msgstr "为在 PT&nbsp;PMA 中持有股份的外国企业主的 KITAS。我们在公司注册的同时管理投资者 KITAS 的流程。"
 
 #: page-services.php:124
 msgid "Investor KITAS eligibility review"
 msgstr "投资者 KITAS 资格审查"
 
 #: page-services.php:125
-msgid "PT PMA share verification"
-msgstr "PT PMA 股份核实"
+msgid "PT&nbsp;PMA share verification"
+msgstr "PT&nbsp;PMA 股份核实"
 
 #: page-services.php:126 page-visa.php:174
 msgid "BKPM / OSS coordination"
 msgstr "BKPM / OSS 协调"
 
 #: page-services.php:127
-msgid "Visa & company synchronisation"
+msgid "Visa &amp; company synchronisation"
 msgstr "签证与公司同步化"
 
 #: page-services.php:129
@@ -8403,11 +8403,11 @@ msgid "Extension Details"
 msgstr "延期详情"
 
 #: page-services.php:149
-msgid "View All Visa Services →"
-msgstr "查看所有签证服务 →"
+msgid "View All Visa Services &rarr;"
+msgstr "查看所有签证服务 &rarr;"
 
 #: page-services.php:165
-msgid "Company Setup & Foreign Investment"
+msgid "Company Setup &amp; Foreign Investment"
 msgstr "公司设立与外国投资"
 
 #: page-services.php:167
@@ -8417,21 +8417,21 @@ msgid ""
 msgstr "为外国投资者在印尼设立和运营商业实体提供端到端法律支持。"
 
 #: page-services.php:175
-msgid "PT PMA Company Formation"
-msgstr "PT PMA 公司成立"
+msgid "PT&nbsp;PMA Company Formation"
+msgstr "PT&nbsp;PMA 公司成立"
 
 #: page-services.php:176
 msgid ""
-"Complete legal setup of a foreign-owned limited liability company (PT PMA) "
+"Complete legal setup of a foreign-owned limited liability company (PT&nbsp;PMA) "
 "in Indonesia. From deed of establishment to OSS business licensing."
-msgstr "在印尼完成外资有限责任公司 (PT PMA) 的完整法律设立。从设立契约到 OSS 营业执照。"
+msgstr "在印尼完成外资有限责任公司 (PT&nbsp;PMA) 的完整法律设立。从设立契约到 OSS 营业执照。"
 
 #: page-services.php:178
 msgid "Articles of association drafting"
 msgstr "公司章程起草"
 
 #: page-services.php:179
-msgid "Notarial deed & AHU registration"
+msgid "Notarial deed &amp; AHU registration"
 msgstr "公证契约与 AHU 注册"
 
 #: page-services.php:180
@@ -8483,12 +8483,12 @@ msgstr "企业结构规划"
 #: page-services.php:202
 msgid ""
 "Before setting up, understand the right legal structure for your business — "
-"PT PMA, representative office, or other options available to foreign "
+"PT&nbsp;PMA, representative office, or other options available to foreign "
 "nationals."
-msgstr "在设立前了解适合您业务的正确法律结构——PT PMA、代表处或外国人可选的其他选项。"
+msgstr "在设立前了解适合您业务的正确法律结构——PT&nbsp;PMA、代表处或外国人可选的其他选项。"
 
 #: page-services.php:204
-msgid "Structure comparison & advice"
+msgid "Structure comparison &amp; advice"
 msgstr "结构对比与建议"
 
 #: page-services.php:205
@@ -8504,7 +8504,7 @@ msgid "Capital planning guidance"
 msgstr "资本规划指导"
 
 #: page-services.php:226
-msgid "Corporate & Business Legal Services"
+msgid "Corporate &amp; Business Legal Services"
 msgstr "公司与商业法律服务"
 
 #: page-services.php:228
@@ -8532,7 +8532,7 @@ msgid "Regulatory change notifications"
 msgstr "法规变更通知"
 
 #: page-services.php:242
-msgid "Director & shareholder rights"
+msgid "Director &amp; shareholder rights"
 msgstr "董事及股东权利"
 
 #: page-services.php:244
@@ -8550,7 +8550,7 @@ msgid "Business contract drafting"
 msgstr "商业合同起草"
 
 #: page-services.php:253
-msgid "Partnership & JV agreements"
+msgid "Partnership &amp; JV agreements"
 msgstr "合伙及合资 (JV) 协议"
 
 #: page-services.php:254
@@ -8622,7 +8622,7 @@ msgid ""
 msgstr "一旦达成一致，我们将开始法律服务——签证申请、公司设立、合同起草或顾问咨询。"
 
 #: page-services.php:310
-msgid "Resolution & Follow-up"
+msgid "Resolution &amp; Follow-up"
 msgstr "解决与后续跟进"
 
 #: page-services.php:311
@@ -8662,7 +8662,7 @@ msgid ""
 msgstr "与印尼执业律师讨论您在印尼的签证、公司设立、投资或合同需求。初次咨询可在线进行。"
 
 #: page-visa-extension.php:19
-msgid "Visa Extension & Stay Permit Renewal"
+msgid "Visa Extension &amp; Stay Permit Renewal"
 msgstr "签证延期及居留许可续期"
 
 #: page-visa-extension.php:21
@@ -8689,7 +8689,7 @@ msgid "Act Now"
 msgstr "立即行动"
 
 #: page-visa-extension.php:64
-msgid "Visa Extension & Stay Permit Renewal in Indonesia"
+msgid "Visa Extension &amp; Stay Permit Renewal in Indonesia"
 msgstr "印尼的签证延期与居留许可续期"
 
 #: page-visa-extension.php:66
@@ -8757,7 +8757,7 @@ msgid ""
 msgstr "在过期前 30–60 天提交您的延期申请以避免任何风险"
 
 #: page-visa-extension.php:126
-msgid "Types of Visa & Permit Extensions We Handle"
+msgid "Types of Visa &amp; Permit Extensions We Handle"
 msgstr "我们处理的签证及许可延期类型"
 
 #: page-visa-extension.php:128
@@ -8817,7 +8817,7 @@ msgid "KITAP validity check"
 msgstr "KITAP 有效期检查"
 
 #: page-visa-extension.php:159
-msgid "Document update & preparation"
+msgid "Document update &amp; preparation"
 msgstr "文件更新及准备"
 
 #: page-visa-extension.php:160
@@ -8883,7 +8883,7 @@ msgid ""
 msgstr "进行国际旅行的 KITAS 持有者需要多次往返许可 (MERP)，以便在重新进入印尼时不会失去其 KITAS 状态。我们作为 KITAS 管理服务的一部分申请及更新 MERP。"
 
 #: page-visa-extension.php:194
-msgid "MERP application & renewal"
+msgid "MERP application &amp; renewal"
 msgstr "MERP 申请与更新"
 
 #: page-visa-extension.php:195
@@ -8922,8 +8922,8 @@ msgid "Eligibility review for KITAS conversion"
 msgstr "转换为 KITAS 的资格审查"
 
 #: page-visa-extension.php:213
-msgid "PT PMA setup for Investor KITAS"
-msgstr "为投资者 KITAS 设立 PT PMA"
+msgid "PT&nbsp;PMA setup for Investor KITAS"
+msgstr "为投资者 KITAS 设立 PT&nbsp;PMA"
 
 #: page-visa-extension.php:214
 msgid "Sponsor coordination"
@@ -9322,7 +9322,7 @@ msgid "KITAS at risk of cancellation"
 msgstr "KITAS 面临被取消的风险"
 
 #: page-visa-extension.php:514
-msgid "Related Visa & Immigration Services"
+msgid "Related Visa &amp; Immigration Services"
 msgstr "相关签证与移民服务"
 
 #: page-visa-extension.php:523
@@ -9339,9 +9339,9 @@ msgstr "在满足 3 年以上 KITAS 历史记录资格后，升级为永久居�
 
 #: page-visa-extension.php:539
 msgid ""
-"Stay permit for foreign shareholders of a PT PMA company registered in "
+"Stay permit for foreign shareholders of a PT&nbsp;PMA company registered in "
 "Indonesia."
-msgstr "为在印尼注册的 PT PMA 公司的外籍股东提供的居留许可。"
+msgstr "为在印尼注册的 PT&nbsp;PMA 公司的外籍股东提供的居留许可。"
 
 #: page-visa-extension.php:552
 msgid "Don't Wait Until It's Too Late"
@@ -9359,7 +9359,7 @@ msgid "Immigration Legal Services"
 msgstr "移民法律服务"
 
 #: page-visa.php:21
-msgid "Visa & Immigration Support in Indonesia"
+msgid "Visa &amp; Immigration Support in Indonesia"
 msgstr "印尼的签证与移民支持"
 
 #: page-visa.php:23
@@ -9377,7 +9377,7 @@ msgid "Lawyer-Supervised Service"
 msgstr "律师监督的服务"
 
 #: page-visa.php:54
-msgid "KITAS & KITAP Specialists"
+msgid "KITAS &amp; KITAP Specialists"
 msgstr "KITAS 与 KITAP 专家"
 
 #: page-visa.php:58
@@ -9389,7 +9389,7 @@ msgid "Confidential Legal Process"
 msgstr "保密的法律流程"
 
 #: page-visa.php:75
-msgid "Indonesian Visa & Immigration: What You Need to Know"
+msgid "Indonesian Visa &amp; Immigration: What You Need to Know"
 msgstr "印尼签证与移民：您需要了解的内容"
 
 #: page-visa.php:77
@@ -9437,7 +9437,7 @@ msgid ""
 msgstr "日本 · 韩国 · 中国 · 新加坡 · 澳大利亚 · 美国 · 英国 · 荷兰 · 德国 · 印度 · 以及其他 40 多个国家。"
 
 #: page-visa.php:111
-msgid "Our Visa & Immigration Services"
+msgid "Our Visa &amp; Immigration Services"
 msgstr "我们的签证与移民服务"
 
 #: page-visa.php:113
@@ -9453,8 +9453,8 @@ msgid ""
 msgstr "Kartu Izin Tinggal Terbatas (KITAS) 是印尼向在印尼工作、投资或生活的外国人颁发的临时居留许可。"
 
 #: page-visa.php:127
-msgid "Investor KITAS (PT PMA shareholders)"
-msgstr "投资者 KITAS (PT PMA 股东)"
+msgid "Investor KITAS (PT&nbsp;PMA shareholders)"
+msgstr "投资者 KITAS (PT&nbsp;PMA 股东)"
 
 #: page-visa.php:128
 msgid "Working / Employee KITAS"
@@ -9473,8 +9473,8 @@ msgid "Valid 1–2 years, renewable"
 msgstr "有效期 1–2 年，可续期"
 
 #: page-visa.php:137
-msgid "KITAS Details →"
-msgstr "KITAS 详情 →"
+msgid "KITAS Details &rarr;"
+msgstr "KITAS 详情 &rarr;"
 
 #: page-visa.php:144
 msgid "Permanent Stay Permit"
@@ -9491,7 +9491,7 @@ msgid "Eligibility review (KITAS history)"
 msgstr "资格审查（KITAS 历史记录）"
 
 #: page-visa.php:151
-msgid "Document preparation & submission"
+msgid "Document preparation &amp; submission"
 msgstr "文件准备与提交"
 
 #: page-visa.php:153
@@ -9507,8 +9507,8 @@ msgid "Valid 5 years, renewable"
 msgstr "有效期 5 年，可续期"
 
 #: page-visa.php:160
-msgid "KITAP Details →"
-msgstr "KITAP 详情 →"
+msgid "KITAP Details &rarr;"
+msgstr "KITAP 详情 &rarr;"
 
 #: page-visa.php:167
 msgid "For Business Owners"
@@ -9517,19 +9517,19 @@ msgstr "面向企业主"
 #: page-visa.php:170
 msgid ""
 "The Investor KITAS is designed specifically for foreign nationals who own "
-"shares in a PT PMA (foreign-owned company) registered in Indonesia."
-msgstr "投资者 KITAS 专为在印尼注册的 PT PMA (外资公司) 中持有股份的外国人设计。"
+"shares in a PT&nbsp;PMA (foreign-owned company) registered in Indonesia."
+msgstr "投资者 KITAS 专为在印尼注册的 PT&nbsp;PMA (外资公司) 中持有股份的外国人设计。"
 
 #: page-visa.php:173
-msgid "PT PMA shareholder verification"
-msgstr "PT PMA 股东核实"
+msgid "PT&nbsp;PMA shareholder verification"
+msgstr "PT&nbsp;PMA 股东核实"
 
 #: page-visa.php:175
 msgid "Investor KITAS application"
 msgstr "投资者 KITAS 申请"
 
 #: page-visa.php:176
-msgid "Company & visa synchronisation"
+msgid "Company &amp; visa synchronisation"
 msgstr "公司与签证同步化"
 
 #: page-visa.php:179
@@ -9537,12 +9537,12 @@ msgid "3–6 weeks processing"
 msgstr "3–6 周处理时间"
 
 #: page-visa.php:180
-msgid "Linked to PT PMA validity"
-msgstr "与 PT PMA 有效期关联"
+msgid "Linked to PT&nbsp;PMA validity"
+msgstr "与 PT&nbsp;PMA 有效期关联"
 
 #: page-visa.php:183
-msgid "Investor Visa Details →"
-msgstr "投资者签证详情 →"
+msgid "Investor Visa Details &rarr;"
+msgstr "投资者签证详情 &rarr;"
 
 #: page-visa.php:190
 msgid "Stay Permit Renewal"
@@ -9555,7 +9555,7 @@ msgid ""
 msgstr "在当前签证或居留许可过期前提供续期或延期的法律支持——避免罚款、逾期风险或驱逐出境。"
 
 #: page-visa.php:197
-msgid "Document checklist & review"
+msgid "Document checklist &amp; review"
 msgstr "文件核对表与审查"
 
 #: page-visa.php:198
@@ -9563,8 +9563,8 @@ msgid "Overstay risk management"
 msgstr "逾期风险管理"
 
 #: page-visa.php:206
-msgid "Extension Details →"
-msgstr "延期详情 →"
+msgid "Extension Details &rarr;"
+msgstr "延期详情 &rarr;"
 
 #: page-visa.php:221
 msgid "How Our Visa Legal Support Works"
@@ -9593,7 +9593,7 @@ msgid ""
 msgstr "我们审查您现有的文件，找出任何不足，并为您特定的签证申请提供所需的完整核对表。"
 
 #: page-visa.php:246
-msgid "Application & Submission"
+msgid "Application &amp; Submission"
 msgstr "申请与提交"
 
 #: page-visa.php:248
@@ -9603,7 +9603,7 @@ msgid ""
 msgstr "我们的律师监督向移民总局 (Ditjen Imigrasi) 准备并提交您的签证申请的过程。"
 
 #: page-visa.php:254
-msgid "Follow-up & Delivery"
+msgid "Follow-up &amp; Delivery"
 msgstr "跟进与交付"
 
 #: page-visa.php:256
@@ -9622,17 +9622,17 @@ msgid ""
 msgstr "<strong>KITAS</strong> (Kartu Izin Tinggal Terbatas) 是临时居留许可，通常有效期为 1–2 年且可续期。<strong>KITAP</strong> (Kartu Izin Tinggal Tetap) 是永久居留许可，有效期为 5 年且可续期，在持有一段时期 KITAS 后符合条件方可申请。KITAP 持有者在印尼享有更稳定的居留权。"
 
 #: page-visa.php:289
-msgid "Do I need an Investor KITAS to run my PT PMA?"
-msgstr "我需要投资者 KITAS 才能运营我的 PT PMA 吗？"
+msgid "Do I need an Investor KITAS to run my PT&nbsp;PMA?"
+msgstr "我需要投资者 KITAS 才能运营我的 PT&nbsp;PMA 吗？"
 
 #: page-visa.php:292
 msgid ""
-"Not necessarily. You can operate a PT PMA while residing abroad or on a "
+"Not necessarily. You can operate a PT&nbsp;PMA while residing abroad or on a "
 "valid business visa. However, if you wish to reside in Indonesia as a "
-"shareholder or director of your PT PMA, an <strong>Investor KITAS</strong> "
+"shareholder or director of your PT&nbsp;PMA, an <strong>Investor KITAS</strong> "
 "is required. This allows you to legally live and manage your business in "
 "Indonesia."
-msgstr "不一定。您可以居住在国外或持有有效的商务签证来运营 PT PMA。然而，如果您希望作为您 PT PMA 的股东或董事在印尼居住，则需要 <strong>投资者 KITAS</strong>。这使您能够在印尼合法生活和管理您的业务。"
+msgstr "不一定。您可以居住在国外或持有有效的商务签证来运营 PT&nbsp;PMA。然而，如果您希望作为您 PT&nbsp;PMA 的股东或董事在印尼居住，则需要 <strong>投资者 KITAS</strong>。这使您能够在印尼合法生活和管理您的业务。"
 
 #: page-visa.php:298
 msgid "How long does it take to get a KITAS?"
@@ -9805,12 +9805,12 @@ msgid "Next and previous articles"
 msgstr "上一篇和下一篇文章"
 
 #: single.php:236
-msgid "← Previous Article"
-msgstr "← 上一篇文章"
+msgid "&larr; Previous Article"
+msgstr "&larr; 上一篇文章"
 
 #: single.php:247
-msgid "Next Article →"
-msgstr "下一篇文章 →"
+msgid "Next Article &rarr;"
+msgstr "下一篇文章 &rarr;"
 
 #: single.php:259
 msgid "Article sidebar"
@@ -9840,13 +9840,13 @@ msgstr "面向外国投资者的<br>免费法律指南"
 
 #: single.php:303
 msgid ""
-"Download our guide covering foreign ownership rules, PT PMA structure, and "
+"Download our guide covering foreign ownership rules, PT&nbsp;PMA structure, and "
 "common legal mistakes."
-msgstr "下载我们涵盖外资所有权规则、PT PMA 结构以及常见法律错误的指南。"
+msgstr "下载我们涵盖外资所有权规则、PT&nbsp;PMA 结构以及常见法律错误的指南。"
 
 #: single.php:307
-msgid "Get Free Guide →"
-msgstr "获取免费指南 →"
+msgid "Get Free Guide &rarr;"
+msgstr "获取免费指南 &rarr;"
 
 #: single.php:340
 msgid "Related Articles"
